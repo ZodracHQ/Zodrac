@@ -47,6 +47,7 @@ tududi was not in the brief, and it is the most important finding of the competi
 - The backend is JavaScript, not TypeScript. The code totals about 343,000 lines, including tests.
 - It has a paid cloud service, so its maintainer would be a competitor as well as an upstream.
 - `package.json` says ISC while the license file says MIT. Both are permissive, but this should be clarified.
+- Offline changes are replayed without merging, so the last write wins, and tasks created offline can fail to sync follow-up edits ([tududi PWA docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/15-pwa.md)).
 - No voice capture, snooze, saved place on interruption, or search by meaning was found in a keyword search of the source.
 
 **Undated tasks.** tududi suggests them, but does not guarantee it. High-priority tasks come first, and its rules offer one nudge for an old task with no priority and no project after 60 days ([tududi suggestion rules](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/02-today-page-sections.md)). A setting can leave out tasks untouched for 90 or 180 days. It is off by default.

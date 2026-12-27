@@ -9,7 +9,7 @@ Twenty-four requirements drawn from this directory. Other parts of the study ref
 | R-01 | Capture needs only text or voice. No project, date or type is required. | E, F | Two interactions or fewer; median under 5 seconds |
 | R-02 | Capture works offline and never loses input. | H | Zero losses in crash and offline tests |
 | R-03 | Every open item has a visible home, and totals reconcile. | F | Automated check finds zero orphans |
-| R-04 | Undated tasks return through a small daily slot. | F, H | No undated item passes its review limit unseen |
+| R-04 | Undated tasks return through a small daily slot. | F, H | No undated item passes its review limit without the person being told |
 | R-05 | The main screen shows one suggested action and a short plan. | H | One Now item; three to five commitments by default |
 | R-06 | A task can have a first step of five minutes or less. | H | Start rate rises within person |
 | R-07 | If-then plans are available, never required. | E | Created in under 15 seconds |

@@ -62,6 +62,8 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | --- | --- | --- |
 | [W3C COGA guidance 2021](https://www.w3.org/TR/coga-usable) | Making Content Usable for People with Cognitive and Learning Disabilities (Working Group Note) | Full text |
 | [WCAG 2.2 additions](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) | New success criteria in WCAG 2.2 | Full text |
+| [OWASP LLM Top 10 2026 (via CSA)](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters) | LLM application risks | Full text; secondary article |
+| [AGPL-3.0 summary](https://choosealicense.com/licenses/agpl-3.0/) | License conditions | Full text |
 
 ## Grade P
 
@@ -92,6 +94,7 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [tududi people and roles](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/19-people-and-roles.md) | Members, contacts, groups | Partial |
 | [tududi AI docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/13-ai-assistant.md) | AI features and providers | Partial |
 | [tududi CalDAV docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/11-caldav-sync.md) | Task sync over CalDAV | Partial |
+| [tududi PWA docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/15-pwa.md) | Offline and install behavior | Partial |
 | [Super Productivity](https://github.com/johannesjo/super-productivity) | Repository, last commit 2026-12-26 | README read |
 | [Vikunja](https://github.com/go-vikunja/vikunja) | Repository | README read |
 | [Vikunja pricing](https://vikunja.io/pricing/) | Plans | Full text |
@@ -105,6 +108,8 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [RFC 4791 (CalDAV)](https://datatracker.ietf.org/doc/rfc4791/) | Calendar access standard | Listing only; not opened |
 | [WebKit: Web Push on iOS](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/) | Home Screen requirement | Full text |
 | [WebKit: Declarative Web Push](https://webkit.org/blog/16535/meet-declarative-web-push/) | Push without a service worker | Full text |
+| [MCP 2026-07-28 changes](https://modelcontextprotocol.io/specification/2026-07-28/changelog) | Protocol changes | Full text |
+| [MCP security best practices](https://modelcontextprotocol.io/specification/draft/basic/security_best_practices) | Attacks and mitigations | Full text |
 
 ## Grade V
 

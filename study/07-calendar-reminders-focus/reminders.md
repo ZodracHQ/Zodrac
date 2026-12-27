@@ -27,6 +27,7 @@ Time, time before an event including travel, place, "when I open my laptop", ano
 
 - On iPhone and iPad, web push works only after the web app is added to the Home Screen, and permission must follow a tap ([WebKit: Web Push on iOS](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/)).
 - Declarative Web Push can show a notification without a service worker, which makes delivery more dependable on recent Apple systems ([WebKit: Declarative Web Push](https://webkit.org/blog/16535/meet-declarative-web-push/)).
+- iPhone web apps cannot receive items from the share sheet ([tududi PWA docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/15-pwa.md)), which also affects quick capture.
 - A web app cannot promise exact alarms on every phone. If critical reminders prove central in testing, a native app becomes necessary. This is a key architecture question.
 - Email and a self-hosted push service are useful fallbacks.
 
