@@ -1,6 +1,24 @@
 # Build Approaches
 
-**Status: recommendation awaiting the founder's decision. Nothing has been forked or built.**
+**Status: under evaluation. Nothing has been selected, forked or built.**
+
+## Second phase: with the feed as a requirement
+
+| Document | Question |
+| --- | --- |
+| [Decision matrix and rankings](./decision-matrix.md) | Which option is strongest, and how sure are we? |
+| [Code review](./code-review.md) | What does the source of the five candidates show? |
+| [A new core](./new-core.md) | What would Zodrac look like if designed from the start? |
+| [Component reuse](./component-reuse.md) | What can be reused, integrated or reimplemented? |
+| [Effort with AI](./effort-with-ai.md) | What would each route cost? |
+
+**Current lean:** an independent core that reuses MIT parts, with a Memos-style feed at its center. This replaces the recommendation below.
+
+---
+
+# First Phase (before the feed was a requirement)
+
+*Kept as a record. Its scores and recommendation have been replaced.*
 
 The [foundation comparison](./foundation-comparison.md) looks at tududi, Memos and a new core in detail, with measurements and cost ranges.
 

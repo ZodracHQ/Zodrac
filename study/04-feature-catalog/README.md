@@ -19,6 +19,21 @@ One list of every planned capability. **Nothing here is implemented in Zodrac.**
 | CAP-6 | Email and chat bot capture | V1 | All | Part | Part | R-01 |
 | CAP-7 | Photo and document to items | V2 | All | No | ? | R-15 |
 
+## Feed
+
+Added on 27 December 2026 as a core requirement. See [the feed](../16-feed/).
+
+| ID | Feature | Phase | For | Memos | tududi | Req |
+| --- | --- | --- | --- | --- | --- | --- |
+| FED-1 | Personal timeline in time order, with an end | MVP | All | Yes | No | R-01 |
+| FED-2 | Records linked to the exact words of a post | MVP | All | No | No | R-03 |
+| FED-3 | Threads, references, tags and reactions | V1 | All | Yes | Part | |
+| FED-4 | Voice, image and document posts | V1 | All | Yes | Part | R-01 |
+| FED-5 | Suggested records from posts | V1 | All | No | Part | R-15 |
+| FED-6 | Finding forgotten commitments | V1 | All | No | No | R-03 |
+| FED-7 | Sharing a post with chosen people | V2 | All | Part | No | R-23 |
+| FED-8 | Separate family, team and organization feeds | V2 | F, T, E | Yes | No | R-23 |
+
 ## Tasks
 
 | ID | Feature | Phase | For | Memos | tududi | Req |
@@ -127,4 +142,4 @@ One list of every planned capability. **Nothing here is implemented in Zodrac.**
 
 ## Reading the table
 
-The MVP has 24 of the 68 features. That is still a lot for a first release, and the [roadmap](../13-roadmap/) splits it into two steps. Most MVP features already exist in tududi. The ones that make Zodrac different are TSK-2, PLN-2, PLN-4, FOC-2 and FOC-3.
+The MVP has 26 of the 76 features. That is still a lot for a first release, and the [roadmap](../13-roadmap/) splits it into two steps. Most MVP features outside the feed already exist in tududi. The ones that make Zodrac different are FED-2, TSK-2, PLN-2, PLN-4, FOC-2 and FOC-3.

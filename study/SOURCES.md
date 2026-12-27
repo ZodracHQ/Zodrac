@@ -44,6 +44,8 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Fitz et al. 2019](https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019+Fitz+Batching.pdf) | Field experiment on batching notifications, 237 participants | Full text |
 | [Zhu, Yang and Hsee 2018](https://academic.oup.com/jcr/article-abstract/45/3/673/4847790) | Five experiments on the mere urgency effect | Abstract |
 | [Silverman, Barasch and Small (reported 2024)](https://phys.org/news/2024-03-streaks.html) | Experiments on intact and broken streaks | University press article; the papers were not opened |
+| [Smart To-Do 2020](https://www.microsoft.com/en-us/research/wp-content/uploads/2020/04/SmartToDo.pdf) | Turning promises in email into to-do items | Full text |
+| [METR update, February 2026](https://metr.org/blog/2026-02-24-uplift-update/) | Trials of AI coding tools with experienced developers | Full text |
 
 ## Grade C
 
@@ -55,6 +57,13 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Eagle et al. 2024](https://leyabreanna.com/papers/body_double_taccess.pdf) | Survey of 220 people on body doubling | Full text |
 | [Bellotti et al. 2004](https://www.academia.edu/4323375/What_a_to_do_studies_of_task_management_towards_the_design_of_a_personal_task_list_manager) | Field studies of personal task management | Full text |
 | [Haraty et al. 2016](https://www.cs.ubc.ca/labs/edapt/papers/haraty2016_2.pdf) | Interviews and survey on individual differences in task management | Full text |
+| [Bernstein et al. 2008](https://people.csail.mit.edu/msbernst/papers/TOIS-final-with-refs.pdf) | Interviews on information scraps (27 people, 533 scraps) | Most of the text |
+| [Van Kleek et al. 2011](https://people.csail.mit.edu/emax/papers/chi2011-finders-keepers.pdf) | How 420 people kept micro-notes over two years | Full text |
+| [Zhao et al. 2011](https://pure.psu.edu/en/publications/microbloggings-impact-on-collaboration-awareness-a-field-study-of/) | Microblogging in work teams | Abstract |
+| [Misirlic, Mayr and Lex 2026 (news release)](https://www.eurekalert.org/news-releases/1146989) | Short-video feeds and ADHD (302 people) | News release; preprint not read |
+| [AI-powered reminders, CSCW 2024](https://erichorvitz.com/AI_powered_collaborative_reminders_CSCW_2024.pdf) | Interviews (11) and survey (45) on inferred commitments | Full text |
+| [Debt Behind the AI Boom 2026](https://arxiv.org/html/2603.28592v2) | 302,600 AI-written commits checked by static analysis | Most of the text (preprint) |
+| [Post-merge quality of agent pull requests 2026](https://arxiv.org/html/2601.20109) | 1,210 merged agent pull requests | Full text (preprint) |
 
 ## Grade G
 
@@ -64,6 +73,7 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [WCAG 2.2 additions](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) | New success criteria in WCAG 2.2 | Full text |
 | [OWASP LLM Top 10 2026 (via CSA)](https://cloudsecurityalliance.org/blog/2026/10/21/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters) | LLM application risks | Full text; secondary article |
 | [AGPL-3.0 summary](https://choosealicense.com/licenses/agpl-3.0/) | License conditions | Full text |
+| [W3C Activity Streams vocabulary](https://w3.org/TR/activitystreams-vocabulary) | Standard words for posts and actions | Found in search; from general knowledge |
 
 ## Grade P
 
@@ -114,6 +124,14 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [tududi hosted mode docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/17-hosted-mode.md) | How its paid service differs | Partial |
 | [Vikunja changelog](https://vikunja.io/changelog) | Release dates and features | Summary of releases 2.5 to 2.9; copy of 2026-12-26 |
 | [Super Productivity assistant docs](https://super-productivity.com/docs/how-to/connect-an-ai-assistant/) | Desktop-only MCP access | Full text |
+| [Seshat](https://github.com/amrelhusseiny/seshat) | Memos fork with tasks, calendar and memory | Code and README |
+| [Blinko](https://github.com/blinkospace/blinko) | Card notes with to-do type and AI | Schema and README |
+| [NoteTrace](https://github.com/TraceApps/notetrace) | Notes, tasks, reminders, optional timeline | README and size |
+| [Daynode](https://github.com/Metrohan/daynode) | Small task and note workspace | README and size |
+| [Ech0](https://github.com/lin-snow/Ech0) | Personal timeline publishing | License and size |
+| [Rote](https://github.com/Rabithua/Rote) | Personal note timeline | License and schema |
+| [Huly source and README](https://github.com/hcengineering/platform) | Platform state and design | Code, README and architecture overview |
+| [Huly self-hosting guide](https://github.com/hcengineering/huly-selfhost) | System requirements | Full text; copy of 2026-11-03 |
 
 ## Grade V
 
@@ -136,6 +154,7 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Vikunja Pro announcement](https://vikunja.io/changelog/vikunja-2.4.0-pro-and-a-new-api) | Paid features and license | Full text |
 | [Vikunja iPhone app listing](https://apps.apple.com/us/app/vikunja/id6751271029) | Unofficial mobile client | Store page; copy of 2026-12-15 |
 | [Moe Memos app listing](https://apps.apple.com/app/moe-memos/id1643902185) | Third-party Memos app | Found in search; page not opened |
+| [Twos listing](https://apps.apple.com/us/app/twos/id1097350934) | Daily list of tasks, notes and events | Store page; copy of 2026-11-08 |
 
 ## Sources that could not be opened
 

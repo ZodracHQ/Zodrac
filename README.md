@@ -44,6 +44,7 @@ families, professionals, teams, and organizations.
 | Implemented | Planned |
 | --- | --- |
 | None | Intelligent task management |
+| | Personal feed, where any post can lead to tasks, notes and events |
 | | Personal knowledge management |
 | | Independent notes and documents |
 | | Smart scheduling and calendar synchronization |
@@ -82,11 +83,13 @@ All research and planning documentation is in the [study directory](./study/).
 - [Research Progress](./study/PROGRESS.md)
 - [Competitive Analysis](./study/02-competitors/)
 - [Memos Deep Dive](./study/03-memos/)
+- [The Feed](./study/16-feed/)
+- [Foundation Decision Matrix](./study/05-build-approaches/decision-matrix.md)
 - [Feature Catalog](./study/04-feature-catalog/)
 - [ADHD and High Workload](./study/20-adhd-and-high-workload/)
 - [Product Roadmap](./study/13-roadmap/)
 
-Memos is one of the foundations being evaluated. No final architecture has been selected.
+Several foundations are being evaluated, including a new core. No final architecture has been selected.
 
 Zodrac is a productivity project. It is not a medical device and does not diagnose or treat ADHD.
 

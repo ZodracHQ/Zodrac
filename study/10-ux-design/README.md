@@ -4,7 +4,13 @@ Concept wireframes for discussion. They are not final designs, and no interface 
 
 ## Interaction model
 
-Four places, in this order: **Now**, **Inbox**, **Everything**, **Search**. Calendar, projects, habits and people appear when they are turned on.
+Four places, in this order: **Feed**, **Plan**, **Everything**, **Search**. The Now card sits at the top of the feed, and the full Now screen opens from it. Calendar, projects, habits and people appear when they are turned on.
+
+### Feed
+
+![Wireframe of the feed: a capture box, the Now card, then posts by day with linked records and one optional suggestion](./images/feed.svg)
+
+Posting comes first. Records appear under the post they came from, and the original words stay. The timeline has an end. More in [the feed](../16-feed/).
 
 ### Now
 

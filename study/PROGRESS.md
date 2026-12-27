@@ -1,13 +1,15 @@
 # Research Progress
 
-**27 December 2026: the research is written and ready for the founder's review.** No implementation has started.
+**27 December 2026: the second research phase is written, except for the founder's original list of 20 applications, which has not been received.** No implementation has started.
 
 | Area | State |
 | --- | --- |
 | Memos, competitors, licenses | Done from code, documentation and vendor pages |
 | ADHD and high workload | Done; 18 topic documents |
 | Feature catalog, design, architecture, AI, security | Done as proposals |
-| Build comparison, roadmap, decisions | Done; waiting for the founder |
+| First build comparison, roadmap | Done |
+| The feed, code review of five candidates, new core, reuse, effort, rankings | Done |
+| Original list of 20 applications | **Waiting for the list** |
 
 ## Not done
 

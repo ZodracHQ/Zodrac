@@ -4,6 +4,8 @@
 
 ## Quick inbox
 
+The inbox is now part of [the feed](../16-feed/): an unsorted post is an inbox item. The rules below apply to posts.
+
 One box takes anything: a thought, task, link, photo or voice note.
 
 | Rule | Detail |

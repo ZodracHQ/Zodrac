@@ -10,7 +10,7 @@ For adults with ADHD the cost is higher. Research reports difficulty with planni
 
 **Zodrac is the assistant that remembers what you put down and helps you pick it back up.**
 
-Three behaviors carry that promise. All three are product hypotheses until tested.
+The center is a personal [feed](../16-feed/), where anything can be posted and nothing has to be organized first. Three behaviors carry that promise. All three are product hypotheses until tested.
 
 1. **Nothing disappears.** Every open item has a visible home, and undated tasks come back in small, regular doses.
 2. **One thing now.** The main screen shows one suggested action and a short plan, with the reason for the suggestion.

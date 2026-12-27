@@ -6,13 +6,15 @@ Decisions only the founder can make. Each has a recommendation. Nothing starts u
 
 ### 1. What should Zodrac be built on?
 
+**Not ready to decide.** The original list of 20 applications still has to be scored. The current lean is the first row.
+
 | Option | Result |
 | --- | --- |
-| **Trial tududi, with a new core as fallback (recommended)** | Two weeks of throwaway work, then a decision based on evidence |
-| New core from the start | Full freedom, but the longest wait before anyone can use it |
-| Extend Memos | Keeps the original idea, but most of the product must be added to a notes app |
+| **New core, reusing MIT parts (current lean)** | Built around the feed. Needs a committed developer for about a year |
+| Extend Memos | The feed exists on the first day. Tasks, planning, offline editing and phone apps must be added |
+| Extend tududi | Tasks exist on the first day. The feed and its links must be added |
 
-This changes the original idea of building on Memos. The full case is in the [foundation comparison](./05-build-approaches/foundation-comparison.md).
+The question that matters most is **who will build and maintain it**. Without a committed developer, extending Memos is more realistic. See the [decision matrix](./05-build-approaches/decision-matrix.md).
 
 ### 2. Who comes first?
 
@@ -38,7 +40,7 @@ Zodrac needs at least one responsible maintainer, and time or money for security
 
 ### 7. Is the first release a web app?
 
-**Recommended:** yes. Accept weaker iPhone notifications and sharing, and decide on a native app using MVP results.
+**Recommended:** yes for the first test, with iPhone and Android apps planned from the start. Native apps are part of the long-term design, but building them before the idea is tested would delay the first users.
 
 ### 8. Should the first test have no AI?
 
@@ -56,11 +58,13 @@ Zodrac needs at least one responsible maintainer, and time or money for security
 
 ## Information needed
 
-The rest of the original master prompt, which ended after section 1.
+- The original list of 20 open-source applications.
+- The rest of the original master prompt, which ended after section 1.
 
 ## Record
 
 | # | Decision | Date |
 | --- | --- | --- |
-| 1 | Open. On 27 December 2026 the founder asked for a [detailed comparison](./05-build-approaches/foundation-comparison.md) first, with no trial or implementation yet | |
+| 1 | Open. On 27 December 2026 the founder asked for a [detailed comparison](./05-build-approaches/foundation-comparison.md) first, and then a second research phase. No trial or implementation | |
+| Feed | **Decided:** a Memos-style feed is a mandatory architectural requirement, and original posts stay as the source | 27 December 2026 |
 | 2 to 9 | Open | |

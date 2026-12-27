@@ -4,7 +4,7 @@ Memos was read at commit `d45e355` (2026-12-26), after release candidate 26.12.0
 
 ## Conclusion
 
-Memos is a healthy, well-engineered, MIT-licensed note timeline. It is not a task system, and its maintainers have designed it around short notes on purpose. Building Zodrac inside it would mean adding almost every core Zodrac entity to a codebase that changes quickly and does not plan for them. **Memos is a good companion and import source, and a weak foundation.**
+Memos is a healthy, well-engineered, MIT-licensed note timeline. It is not a task system, and its maintainers have designed it around short notes on purpose. Building Zodrac inside it would mean adding almost every core Zodrac entity to a codebase that changes quickly and does not plan for them. **Memos is a good companion and import source, and a weak foundation for tasks.** Since the feed became mandatory, its timeline makes it the closest existing match on that point; see the [decision matrix](../05-build-approaches/decision-matrix.md).
 
 - [Architecture and data model](./architecture.md)
 - [Gap analysis against Zodrac](./gap-analysis.md)

@@ -18,6 +18,7 @@ Product research for Zodrac. **Nothing described here has been built.**
 | [03 Memos](./03-memos/) | Is Memos a suitable base? |
 | [04 Feature catalog](./04-feature-catalog/) | What could Zodrac do, and when? |
 | [05 Build approaches](./05-build-approaches/) | Fork, extend or build? |
+| [Decision matrix and rankings](./05-build-approaches/decision-matrix.md) | Which foundation is strongest once the feed is required? |
 | [Foundation comparison](./05-build-approaches/foundation-comparison.md) | tududi, Memos or a new core, and why not the others? |
 | [06 Capture, tasks and notes](./06-capture-tasks-notes/) | How do things get in and never get lost? |
 | [07 Calendar, reminders and focus](./07-calendar-reminders-focus/) | How does Zodrac handle time? |
@@ -29,6 +30,7 @@ Product research for Zodrac. **Nothing described here has been built.**
 | [13 Roadmap](./13-roadmap/) | In what order? |
 | [14 Security and privacy](./14-security-and-privacy/) | How is private data protected? |
 | [15 Licensing](./15-licensing/) | What do the licenses allow? |
+| [16 The feed](./16-feed/) | How does a post become the source of everything else? |
 | [20 ADHD and high workload](./20-adhd-and-high-workload/) | What does the evidence say? |
 
 ## How to read claims

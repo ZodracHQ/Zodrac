@@ -48,11 +48,12 @@ Decide what Zodrac should be, who it serves first, and what it should be built o
 | [13-roadmap](./13-roadmap/) | Phases, gates and validation |
 | [14-security-and-privacy](./14-security-and-privacy/) | Threats and controls |
 | [15-licensing](./15-licensing/) | License review |
+| [16-feed](./16-feed/) | The timeline as the center of the product |
 | [20-adhd-and-high-workload](./20-adhd-and-high-workload/) | Evidence and product requirements |
 
 ## Gaps in the brief
 
-The master prompt received for this study ends after its first section. Folder numbers 02, 03, 04, 13 and 20 come from the founder's text. The other numbers and names were chosen for this study, and 16 to 19 are left free. The missing sections were reconstructed from the founder's summary: a unified feature catalog, a deep study of Memos with its forks and licenses, a comparison of build approaches, quick inbox, independent tasks and notes, real calendar sync, reminders, focus mode, undated tasks that never disappear, projects, personal memory, contacts, habits, teamwork, reports, distraction-aware design and contexts.
+The master prompt received for this study ends after its first section. Folder numbers 02, 03, 04, 13 and 20 come from the founder's text. The other numbers and names were chosen for this study, and 17 to 19 are left free. The missing sections were reconstructed from the founder's summary: a unified feature catalog, a deep study of Memos with its forks and licenses, a comparison of build approaches, quick inbox, independent tasks and notes, real calendar sync, reminders, focus mode, undated tasks that never disappear, projects, personal memory, contacts, habits, teamwork, reports, distraction-aware design and contexts.
 
 If the full prompt sets other requirements, this plan should be updated against it.
 

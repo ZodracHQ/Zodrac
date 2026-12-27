@@ -5,7 +5,7 @@
 ```mermaid
 flowchart LR
     A[0. Decide] --> B[1. Listen]
-    B --> C[2. Foundation trial]
+    B --> C[2. Foundation proof]
     C --> D[3. MVP core]
     D --> E[4. MVP complete]
     E --> F[5. Version 1]
@@ -16,21 +16,21 @@ flowchart LR
 
 The founder reviews this study and answers the [open decisions](../FOUNDER-DECISIONS.md).
 
-**Gate:** scope, first audience and foundation trial approved in writing.
+**Gate:** scope, first audience and foundation approved in writing.
 
 ## Stage 1: Listen
 
-Interview 8 to 12 people: about two thirds adults who identify as having ADHD, and one third with heavy workloads. Show paper versions of the [wireframes](../10-ux-design/). Pay participants, and do not ask for medical records.
+Interview 8 to 12 people: about two thirds adults who identify as having ADHD, and one third with heavy workloads. Show paper versions of the [wireframes](../10-ux-design/), including the feed. Pay participants, and do not ask for medical records.
 
 Learn: How did they lose track of something last week? Where do undated tasks go? How do they return after an interruption? What made them leave earlier apps?
 
 **Gate:** at least two of the three core behaviors match problems most participants describe without prompting. If not, change the product idea.
 
-## Stage 2: Foundation trial
+## Stage 2: Foundation proof
 
-Run the [time-boxed tududi trial](../05-build-approaches/#recommendation).
+Test the least certain parts of the chosen foundation before building on it. For a new core, these are [offline merging, source links and extraction](../05-build-approaches/new-core.md#a-proof-that-could-be-run-first-if-approved). For an existing project, they are installing it and adding a feed.
 
-**Gate:** fewer than two failed checks. Otherwise, use a new core.
+**Gate:** no data lost in random conflict tests, and every record opens its exact source. Otherwise, reconsider the foundation.
 
 ## Stage 3: MVP core
 
@@ -38,6 +38,7 @@ The smallest version that tests the idea with one user and one server:
 
 | Included | IDs |
 | --- | --- |
+| Personal feed, with records linked to their source post | FED-1, FED-2 |
 | Capture, offline and with simple dates | CAP-1, CAP-2, CAP-5 |
 | Tasks, first step, planned and due dates, let go | TSK-1, TSK-3, TSK-4, TSK-9 |
 | Undated tasks that return | TSK-2 |
@@ -51,19 +52,19 @@ No AI is needed, which keeps the test clean.
 
 ## Stage 4: MVP complete
 
-Adds sharing from other apps, notes, simple projects, calendar reading, reminders and tested backups (CAP-3, NOT-1, PRJ-1, CAL-1, REM-1, PLT-2).
+Adds receiving shares from other apps, notes, simple projects, calendar reading, reminders and tested backups (CAP-3, NOT-1, PRJ-1, CAL-1, REM-1, PLT-2).
 
 **Gate:** no lost data in crash, offline and restore tests. A person who is not a developer can install it. Security review passed.
 
 ## Stage 5: Version 1
 
-AI suggestions with a choice of provider, voice, MCP server, CalDAV sync, contexts, adaptive reminders, habits, contacts, offline editing, imports and Arabic.
+Rich posts with threads and voice, suggested records, forgotten commitments, AI with a choice of provider, voice, MCP server, CalDAV sync, contexts, adaptive reminders, habits, contacts, offline editing, imports and Arabic.
 
 **Gate:** AI meets its [quality targets](../12-ai-and-mcp/), and calendar sync passes its [test list](../07-calendar-reminders-focus/calendar-sync.md).
 
 ## Stage 6: Version 2
 
-Families, teams, handover, reports, Google and Microsoft two-way sync, MCP client and automation rules.
+Shared posts, family and team feeds, handover, reports, Google and Microsoft two-way sync, MCP client and automation rules.
 
 Enterprise audit and provisioning, live co-editing and location reminders come later, on demand.
 

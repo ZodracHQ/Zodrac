@@ -1,5 +1,7 @@
 # Architecture
 
+> The feed became the center of the design on 27 December 2026. For the current shape, read [a new core](../05-build-approaches/new-core.md) and the [feed data model](../16-feed/#data-model). This page still covers operations, quality targets and general principles.
+
 A target shape that suits either leading option in [build approaches](../05-build-approaches/). No technology has been selected.
 
 ## Principles

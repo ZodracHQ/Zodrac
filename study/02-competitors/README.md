@@ -12,6 +12,8 @@
 4. **Automatic scheduling is expensive and divisive.** Motion starts at $19 a month. In one study a participant with ADHD said "I want it to suggest, not decide" ([Chen, Meng and Nie 2026](https://arxiv.org/pdf/2603.17258)).
 5. **Voice capture and MCP are becoming standard.** Todoist, Sunsama, Akiflow, tududi, Vikunja and Memos all list MCP support.
 
+6. **Feed and tasks rarely meet.** No reviewed project keeps a post as the lasting source of many linked records. See [the feed](../16-feed/).
+
 ## Limits
 
 Products were not tested hands-on. Prices are in US dollars unless noted, were read between 21 and 27 December 2026 from pages that may be cached, and will change. A blank or "not found" means the feature was not seen in the pages read, not that it is absent.

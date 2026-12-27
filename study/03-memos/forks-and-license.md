@@ -22,7 +22,7 @@ GitHub reports about 5,100 forks. Most forks found by search are plain copies. T
 | [k8sautom8/memos](https://github.com/k8sautom8/memos) | Adds Ollama tag generation, a writing assistant and text-to-speech. Last commit seen: 2026-01-12, so it has missed a year of upstream changes. |
 | [xiaot623/memos](https://github.com/xiaot623/memos) | A personal fork. The commits seen were upstream's, ending 2026-09-08. |
 
-The first fork is the most useful precedent. It stays current by **not changing the database**. Zodrac cannot follow that rule, because tasks, reminders and projects need new tables. No maintained fork was found that adds a full task system or calendar sync.
+The first fork is the most useful precedent. It stays current by **not changing the database**. Zodrac cannot follow that rule, because tasks, reminders and projects need new tables. A later search found [Seshat](https://github.com/amrelhusseiny/seshat), a recent single-user fork that does add task and calendar tables. It dropped multi-user support, and no calendar sync was found in its documentation. No fork was found that adds these while keeping several users.
 
 ## License
 

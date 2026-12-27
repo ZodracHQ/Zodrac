@@ -17,7 +17,7 @@ Keeping attention on the chosen task, including distraction caused by the produc
 These are design ideas, not findings.
 
 - A distraction inbox, where a stray thought is parked without leaving the task, will protect focus sessions.
-- The product itself should have no feed, no badges by default and no promotional prompts.
+- The product itself should have no ranked or endless feed, no badges by default and no promotional prompts. A personal timeline in time order, with an end, is a core requirement; see [the feed](../16-feed/).
 
 ## Requirements
 

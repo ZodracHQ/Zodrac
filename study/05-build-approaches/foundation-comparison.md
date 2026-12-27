@@ -1,6 +1,8 @@
 # Foundation Comparison: tududi, Memos and a New Core
 
-**Written on 27 December 2026 for the founder's foundation decision. No trial or implementation has started.**
+**First phase, 27 December 2026. No trial or implementation has started.**
+
+> **Replaced in part.** This was written before the feed became mandatory. Its recommendation and cost table are replaced by the [decision matrix](./decision-matrix.md) and [effort estimate](./effort-with-ai.md). Its measurements still stand.
 
 ## Summary
 
