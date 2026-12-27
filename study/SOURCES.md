@@ -19,23 +19,49 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 
 | Source | What it covers | How it was read |
 | --- | --- | --- |
+| [Marx et al. 2021](https://www.adhdevidence.org/blog/time-blindness-found-to-be-a-consistent-feature-of-adhd) | Meta-analysis of 55 studies on perceptual timing in ADHD | Secondary summary by the ADHD Evidence Project; the paper itself (doi:10.1016/j.jaac.2021.12.004) was not opened |
+| [Executive function meta-analysis 2005](https://pubmed.ncbi.nlm.nih.gov/15950006/) | 83 studies of executive function in ADHD (Biological Psychiatry 57:1336-46) | Abstract |
+| [Jackson and MacKillop 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5049699) | Meta-analysis of delay discounting in ADHD, 25 comparisons | Full text |
 | [Song et al. 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7916320) | Global prevalence of adult ADHD | Full text |
+| [Schofield et al. 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12969067/) | Scoping review of 133 studies on digital health technology for adults with ADHD | Full text |
+| [Gollwitzer and Sheeran 2006](https://psycnet.apa.org/record/2007-19538-002) | Meta-analysis of implementation intentions, 94 tests | Figures taken from a secondary summary (howtostopprocrastinating.org); the paper itself was not opened |
+| [Gilbert et al. 2023](https://samgilbert.net/pubs/Gilbert2023PsychonomicBulletin.pdf) | Review of intention offloading (external reminders) | Full text |
+| [Dang et al. 2025](https://journals.sagepub.com/doi/10.1177/18344909251386084) | Multi-lab ego-depletion test, 14 samples, 2,078 participants | Full text |
+| [Hagger et al. 2016](https://www.researchgate.net/publication/299470397_A_Multilab_Preregistered_Replication_of_the_Ego-Depletion_Effect) | Earlier multi-lab replication of ego depletion | Listing only; not opened |
+| [Scheibehenne et al. 2010](https://scheibehenne.com/ScheibehenneGreifenederTodd2010.pdf) | Meta-analysis of choice overload, 50 experiments | Full text |
 
 ## Grade B
 
 | Source | What it covers | How it was read |
 | --- | --- | --- |
+| [Mette 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9962130/) | Narrative review of 9 studies on time perception in adults with ADHD | Full text |
+| [Mostert et al. 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4788979) | 133 adults with ADHD and 132 controls; neuropsychological heterogeneity | Full text |
+| [Fuermaier et al. 2013](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0058338&type=printable) | Complex prospective memory, 45 adults with ADHD and 45 controls | Full text |
+| [Baumeister et al. 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13475384/) | Randomized trial of an unguided digital intervention, 307 adults | Full text |
+| [Mark, Gudith and Klocke 2008](https://ics.uci.edu/~gmark/chi08-mark.pdf) | Lab experiment on interrupted work, 48 participants | Full text |
+| [Leroy and Glomb 2018](https://experts.umn.edu/en/publications/tasks-interrupted-how-anticipating-time-pressure-on-resumption-of/) | Four studies on attention residue and ready-to-resume plans | Abstract |
+| [Masicampo and Baumeister 2011](https://users.wfu.edu/masicaej/MasicampoBaumeister2011JPSP.pdf) | Experiments on unfulfilled goals and specific plans | Full text |
+| [Fitz et al. 2019](https://static1.squarespace.com/static/57a40c19414fb54f51f8095f/t/685daca461a93c25f5b3dabe/1750969509917/2019+Fitz+Batching.pdf) | Field experiment on batching notifications, 237 participants | Full text |
+| [Zhu, Yang and Hsee 2018](https://academic.oup.com/jcr/article-abstract/45/3/673/4847790) | Five experiments on the mere urgency effect | Abstract |
+| [Silverman, Barasch and Small (reported 2024)](https://phys.org/news/2024-03-streaks.html) | Experiments on intact and broken streaks | University press article; the papers were not opened |
 
 ## Grade C
 
 | Source | What it covers | How it was read |
 | --- | --- | --- |
+| [Knouse et al. 2022](https://journals.plos.org/digitalhealth/article?id=10.1371%2Fjournal.pdig.0000083) | Uncontrolled feasibility study of an ADHD app, 241 adults | Full text |
 | [Chen, Meng and Nie 2026](https://arxiv.org/pdf/2603.17258) | Interviews (22) and speed dating (20) with adults with ADHD on task management | Full text (preprint) |
+| [Erqsous et al. 2026](https://sensifylab.cis.udel.edu/docs/2026-Erqsous-MobileHCI_Paper.pdf) | Interviews and prototype walkthrough with 17 adults with ADHD | Full text |
+| [Eagle et al. 2024](https://leyabreanna.com/papers/body_double_taccess.pdf) | Survey of 220 people on body doubling | Full text |
+| [Bellotti et al. 2004](https://www.academia.edu/4323375/What_a_to_do_studies_of_task_management_towards_the_design_of_a_personal_task_list_manager) | Field studies of personal task management | Full text |
+| [Haraty et al. 2016](https://www.cs.ubc.ca/labs/edapt/papers/haraty2016_2.pdf) | Interviews and survey on individual differences in task management | Full text |
 
 ## Grade G
 
 | Source | What it covers | How it was read |
 | --- | --- | --- |
+| [W3C COGA guidance 2021](https://www.w3.org/TR/coga-usable) | Making Content Usable for People with Cognitive and Learning Disabilities (Working Group Note) | Full text |
+| [WCAG 2.2 additions](https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/) | New success criteria in WCAG 2.2 | Full text |
 
 ## Grade P
 
@@ -73,6 +99,12 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Khoj](https://github.com/khoj-ai/khoj) | Repository; in maintenance mode | README read |
 | [Mem0](https://github.com/mem0ai/mem0) | Memory layer | README read |
 | [Nextcloud Tasks](https://github.com/nextcloud/tasks) | CalDAV task client list | README read |
+| [Google Calendar sync guide](https://developers.google.com/workspace/calendar/api/guides/sync) | Incremental sync | Full text |
+| [Google app audience rules](https://support.google.com/cloud/answer/15549945?hl=en) | Testing limits and user caps | Full text |
+| [Microsoft Graph event delta](https://learn.microsoft.com/en-us/graph/api/event-delta?view=graph-rest-1.0) | Incremental sync for Outlook | Listing only; not opened |
+| [RFC 4791 (CalDAV)](https://datatracker.ietf.org/doc/rfc4791/) | Calendar access standard | Listing only; not opened |
+| [WebKit: Web Push on iOS](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/) | Home Screen requirement | Full text |
+| [WebKit: Declarative Web Push](https://webkit.org/blog/16535/meet-declarative-web-push/) | Push without a service worker | Full text |
 
 ## Grade V
 
