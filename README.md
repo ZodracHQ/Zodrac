@@ -1,31 +1,27 @@
 ﷽
 
-#Zodrac
-# Zodrac.com
-
-Zodrac is an open-source, AI-powered personal assistant designed for people with ADHD and demanding workloads, bringing tasks, notes, calendars, knowledge, and intelligent automation into one distraction-minimized workspace.
 # Zodrac
 
 ### Your Personal AI Assistant
 
 **Less distraction. More clarity. Better execution.**
 
-Zodrac is an open-source, self-hosted personal AI assistant
-designed for people with ADHD, demanding workloads,
-complex responsibilities, and multiple ongoing projects.
+> **Status: research and product discovery.** There is no Zodrac application yet.
+> Nothing can be installed, and every capability below is planned, not implemented.
 
-Its mission is to reduce cognitive overload, simplify
-daily organization, and help people remember, prioritize,
-focus, and follow through on their commitments.
+Zodrac is planned as an open-source, self-hosted personal AI assistant for people
+with ADHD, demanding workloads, complex responsibilities, and multiple ongoing projects.
 
-Zodrac brings tasks, notes, calendars, personal knowledge,
-and intelligent automation together in one unified workspace.
+Its mission is to reduce cognitive overload, simplify daily organization, and help
+people remember, prioritize, focus, and follow through on their commitments.
+
+It is intended to bring tasks, notes, calendars, personal knowledge, and intelligent
+automation together in one unified workspace.
 
 ## Why Zodrac?
 
-Managing multiple responsibilities can become overwhelming,
-especially when information is scattered across applications,
-tasks are forgotten, and interruptions break concentration.
+Managing multiple responsibilities can become overwhelming, especially when information
+is scattered across applications, tasks are forgotten, and interruptions break concentration.
 
 Zodrac is being designed to help users:
 
@@ -40,29 +36,30 @@ Zodrac is being designed to help users:
 
 ## Product Vision
 
-Zodrac aims to become a personal and collaborative
-productivity platform for individuals, families, professionals,
-teams, and organizations.
+Zodrac aims to become a personal and collaborative productivity platform for individuals,
+families, professionals, teams, and organizations.
 
-### Planned Capabilities
+### Capabilities
 
-- Intelligent Task Management
-- Personal Knowledge Management
-- Independent Notes and Documents
-- Smart Scheduling
-- Calendar Synchronization
-- Intelligent Reminders
-- ADHD-Friendly Focus Modes
-- Personal and Organizational Memory
-- Project and Activity Management
-- Habit and Goal Tracking
-- Team Collaboration
-- Voice and Natural Language Capture
-- AI Assistant Integration
-- MCP Server and Client
-- Workflow Automation
-- Cross-Device Synchronization
-- Self-Hosting and Automated Backups
+| Implemented | Planned |
+| --- | --- |
+| None | Intelligent task management |
+| | Personal knowledge management |
+| | Independent notes and documents |
+| | Smart scheduling and calendar synchronization |
+| | Intelligent reminders |
+| | ADHD-friendly focus modes |
+| | Personal and organizational memory |
+| | Project and activity management |
+| | Habit and goal tracking |
+| | Team collaboration |
+| | Voice and natural language capture |
+| | AI assistant integration, MCP server and client |
+| | Workflow automation |
+| | Cross-device synchronization |
+| | Self-hosting and automated backups |
+
+Planned capabilities may change or be dropped as the research and user testing progress.
 
 ## Design Principles
 
@@ -75,33 +72,23 @@ teams, and organizations.
 - Protect user privacy and data ownership.
 - Keep the core experience simple.
 
-## Project Status
-
-**Current Phase: Research and Product Discovery**
-
-Zodrac is currently in its research and planning phase.
-
-The project is evaluating existing open-source technologies,
-productivity applications, user experience patterns,
-and technical architectures.
-
-Memos is being evaluated as a potential foundation.
-
-No final architecture has been selected.
-Product implementation has not started.
-
 ## Research
 
-All research and planning documentation is maintained
-inside the [study directory](./study/).
+All research and planning documentation is in the [study directory](./study/).
 
+- [Executive Summary](./study/EXECUTIVE-SUMMARY.md)
 - [Research Overview](./study/README.md)
 - [Research Plan](./study/PLAN.md)
 - [Research Progress](./study/PROGRESS.md)
 - [Competitive Analysis](./study/02-competitors/)
 - [Memos Deep Dive](./study/03-memos/)
 - [Feature Catalog](./study/04-feature-catalog/)
+- [ADHD and High Workload](./study/20-adhd-and-high-workload/)
 - [Product Roadmap](./study/13-roadmap/)
+
+Memos is one of the foundations being evaluated. No final architecture has been selected.
+
+Zodrac is a productivity project. It is not a medical device and does not diagnose or treat ADHD.
 
 ## Founder
 
@@ -113,4 +100,4 @@ https://zodrac.com
 
 ## License
 
-MIT License
+[MIT License](./LICENSE)
