@@ -1,6 +1,6 @@
 # Decision Matrix and Rankings
 
-**No foundation has been selected.** Scores are judgments from code and documents, not measurements. They include the feed as a mandatory requirement. Everything was read, and nothing was run.
+**The founder agrees with the preliminary direction of an independent core with selective reuse. It is not a final architecture approval.** Scores are judgments from code and documents, not measurements. They include the feed as a mandatory requirement. Everything was read, and nothing was run.
 
 ## Results
 
@@ -25,6 +25,90 @@ In brackets is a poor result for the new core: lower technical scores, slower de
 3. **Best long-term foundation.** A new core reusing MIT parts leads. In the poor case it ties with Memos.
 
 **Building everything from scratch is the weaker form of a new core.** Reusing proven parts scores better in every ranking.
+
+## The original 20
+
+The founder supplied the original list on 27 December 2026. All 20 were scored on the same criteria. Each has [its own profile](../02-competitors/apps/).
+
+| Application | Technical | Technical without the feed | MIT-compatible | Ten-year |
+| --- | --- | --- | --- | --- |
+| **New core, reusing MIT parts, for comparison** | **87%** | **84%** | **74%** | **79%** |
+| Kanboard | 49% | 56% | 49% | 58% |
+| Vikunja | 59% | 68% | Not eligible | 58% |
+| Super Productivity | 58% | 67% | 51% | 53% |
+| Kan | 52% | 60% | Not eligible | 48% |
+| Taskwarrior | 41% | 52% | 39% | 47% |
+| Plane | 53% | 61% | Not eligible | 46% |
+| Leantime | 54% | 62% | Not eligible | 46% |
+| Taskbook | 25% | 21% | 29% | 45% |
+| Tasks.md | 25% | 26% | 29% | 45% |
+| Huly | 61% | 62% | Unclear | 43% |
+| Tasks.org | 53% | 66% | Not eligible | 42% |
+| Redmine | 51% | 58% | Not eligible | 41% |
+| Focalboard | 36% | 40% | Not eligible | 41% |
+| WeKan | 41% | 46% | 35% | 40% |
+| OpenProject | 61% | 71% | Not eligible | 39% |
+| Taskcafe | 34% | 38% | Not eligible | 38% |
+| Dooit | 18% | 23% | 22% | 36% |
+| Nextcloud Tasks | 34% | 42% | Not eligible | 32% |
+| Habitica | 38% | 47% | Not eligible | 31% |
+| Planify | 33% | 42% | Not eligible | 30% |
+
+**None of the 20 changes the direction.**
+
+- The best of them, Vikunja and Kanboard, reach 58% for ten years. That is below the poor case for a new core (62%).
+- Removing the feed requirement raises OpenProject, Vikunja, Super Productivity and Tasks.org, but none comes within ten points of a new core. The choice therefore does not rest on the feed alone.
+- Kanboard scores well because it is small, MIT-licensed and easy to run. Its maintainers describe it as being in maintenance mode, so it is a source of ideas and rules, not a base.
+- Seven of the 20 are under MIT: Super Productivity, WeKan, Kanboard, Taskbook, Taskwarrior, Dooit and Tasks.md. Their code can be reused. See the [component inventory](./component-inventory.md).
+- Focalboard, Taskcafe, Dooit and Taskbook are no longer actively developed.
+
+<details><summary>Scores for each criterion</summary>
+
+Technical criteria, 0 to 5:
+
+| Application | Feed | Tasks | Data model | Offline | Collaboration | AI, MCP | Phone | Code | Self-hosting |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Plane | 1 | 4 | 4 | 1 | 5 | 2 | 1 | 4 | 2 |
+| Focalboard | 1 | 2 | 3 | 1 | 3 | 0 | 1 | 2 | 4 |
+| WeKan | 1 | 4 | 2 | 1 | 4 | 1 | 2 | 1 | 4 |
+| OpenProject | 1 | 5 | 4 | 1 | 5 | 4 | 3 | 4 | 2 |
+| Habitica | 0 | 3 | 2 | 1 | 3 | 0 | 5 | 3 | 2 |
+| Leantime | 1 | 4 | 3 | 1 | 4 | 4 | 3 | 3 | 4 |
+| Kanboard | 1 | 4 | 3 | 1 | 4 | 1 | 1 | 4 | 5 |
+| Taskbook | 2 | 1 | 1 | 1 | 0 | 0 | 0 | 3 | 3 |
+| Taskwarrior | 0 | 5 | 3 | 3 | 0 | 1 | 0 | 4 | 3 |
+| Kan | 1 | 2 | 3 | 1 | 4 | 4 | 4 | 4 | 4 |
+| Redmine | 1 | 4 | 4 | 1 | 5 | 0 | 1 | 4 | 3 |
+| Planify | 0 | 4 | 2 | 3 | 1 | 0 | 0 | 3 | 2 |
+| Tasks.org | 0 | 5 | 2 | 4 | 2 | 3 | 4 | 4 | 2 |
+| Taskcafe | 1 | 2 | 3 | 1 | 3 | 0 | 0 | 2 | 4 |
+| Dooit | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 3 | 2 |
+| Tasks.md | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 3 | 5 |
+| Nextcloud Tasks | 0 | 3 | 2 | 2 | 3 | 0 | 1 | 3 | 2 |
+
+Long-term criteria, 0 to 5:
+
+| Application | Control | Upkeep | Dependency health | License freedom | Speed | Low risk |
+| --- | --- | --- | --- | --- | --- | --- |
+| Plane | 2 | 2 | 4 | 2 | 2 | 2 |
+| Focalboard | 4 | 1 | 1 | 3 | 2 | 1 |
+| WeKan | 2 | 1 | 1 | 5 | 2 | 1 |
+| OpenProject | 1 | 1 | 4 | 1 | 1 | 2 |
+| Habitica | 1 | 2 | 3 | 1 | 1 | 1 |
+| Leantime | 2 | 2 | 3 | 2 | 2 | 2 |
+| Kanboard | 4 | 3 | 2 | 5 | 2 | 2 |
+| Taskbook | 4 | 3 | 1 | 5 | 1 | 1 |
+| Taskwarrior | 2 | 3 | 4 | 5 | 1 | 1 |
+| Kan | 3 | 2 | 3 | 2 | 2 | 2 |
+| Redmine | 2 | 2 | 3 | 1 | 1 | 2 |
+| Planify | 2 | 1 | 3 | 1 | 1 | 1 |
+| Tasks.org | 2 | 2 | 3 | 1 | 1 | 2 |
+| Taskcafe | 4 | 1 | 1 | 3 | 1 | 1 |
+| Dooit | 3 | 2 | 1 | 5 | 1 | 1 |
+| Tasks.md | 4 | 3 | 1 | 5 | 1 | 1 |
+| Nextcloud Tasks | 1 | 2 | 3 | 2 | 1 | 1 |
+
+</details>
 
 ## Criteria and evidence
 
@@ -92,14 +176,14 @@ These shares show how stable the arithmetic is. They do not show how likely a ne
 
 The evidence now leans toward **an independent core that reuses MIT parts, with a Memos-style feed at its center**. Confidence is medium: high that no existing project provides the needed center, and low that a new core will be delivered well.
 
-**This replaces the earlier recommendation to try tududi first.** It is a lean, not a selection. It should change if:
+**This replaces the earlier recommendation to try tududi first.** The founder accepted this as a preliminary direction on 27 December 2026. It should change if:
 
 - no committed developer is available for about a year. Then Memos, extended in the way Seshat was, is the realistic choice;
 - early sync tests fail;
-- the founder's original list of 20 applications, still awaited, contains a stronger candidate.
+- a second reviewer scores the candidates very differently.
 
 ## Limits
 
 - One reviewer gave all scores. A second opinion from an experienced developer would help.
 - The new core's scores come from the same study that designed it, which invites bias. The poor case is shown for that reason.
-- The founder's original 20 applications have not been scored, because the list has not been received.
+- The seven MIT products and the others in the original 20 were scored from code and documents, in less depth than the five leading candidates.

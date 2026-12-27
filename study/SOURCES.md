@@ -132,6 +132,10 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Rote](https://github.com/Rabithua/Rote) | Personal note timeline | License and schema |
 | [Huly source and README](https://github.com/hcengineering/platform) | Platform state and design | Code, README and architecture overview |
 | [Huly self-hosting guide](https://github.com/hcengineering/huly-selfhost) | System requirements | Full text; copy of 2026-11-03 |
+| [Apple Reminders guide](https://support.apple.com/en-ph/102484) | Reminders features and limits | Full page |
+| [Apple forum: sections and subtasks in EventKit](https://developer.apple.com/forums/thread/820848) | Apple engineer: no API for subtasks (April 2026) | Full thread |
+| [Google Tasks API reference](https://developers.google.com/tasks/reference/rest/v1/tasks) | Time of a due date is discarded | Full page |
+| [Google Tasks API release notes](https://developers.google.com/workspace/tasks/release-notes.md) | MCP server and deadline field, late 2026 | Full page |
 
 ## Grade V
 
@@ -140,6 +144,7 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Leantime on ADHD](https://leantime.io/?p=24502) | Vendor article on neurodivergent design | Full text |
 | [Todoist pricing](https://www.todoist.com/pricing) | Plans | Page, copy of 2026-12-26 |
 | [Todoist Ramble help](https://www.todoist.com/help/articles/use-ramble-to-add-tasks-by-voice-P1Raq7vVF) | Voice capture | Full text |
+| [Todoist 2026 changelog](https://www.todoist.com/help/articles/2026-changelog-HD3jJAtLd) | Recent changes | October to December only |
 | [Motion pricing](https://www.usemotion.com/pricing) | Plans | Page, copy of 2026-12-26 |
 | [Sunsama pricing](https://www.sunsama.com/pricing) | Plans | Page, copy of 2026-12-26 |
 | [Reclaim pricing](https://reclaim.ai/pricing) | Plans | Page, copy of 2026-12-27 |
@@ -155,6 +160,22 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Vikunja iPhone app listing](https://apps.apple.com/us/app/vikunja/id6751271029) | Unofficial mobile client | Store page; copy of 2026-12-15 |
 | [Moe Memos app listing](https://apps.apple.com/app/moe-memos/id1643902185) | Third-party Memos app | Found in search; page not opened |
 | [Twos listing](https://apps.apple.com/us/app/twos/id1097350934) | Daily list of tasks, notes and events | Store page; copy of 2026-11-08 |
+| [Todoist pricing](https://www.todoist.com/pricing) | Plans, limits and feature table | Full page |
+| [Todoist 2026 changelog](https://www.todoist.com/help/articles/2026-changelog-HD3jJAtLd) | Recent product changes | Part: October to December 2026 |
+| [Use Todoist with Twist (help)](https://www.todoist.com/help/articles/how-to-use-todoist-and-twist-together-7k7nhEke) | Setup and behavior of the integration | Full page |
+| [Todoist integration page for Twist](https://todoist.com/integrations/apps/twist) | What the integration offers | Full page, copy of November 2026 |
+| [Twist pricing](https://twist.com/pricing) | Plans, and notice that Twist closes on 1 March 2027 | Full page |
+| [Twist home page](https://twist.com/) | Closure notice and concepts | Full page |
+| [Todoist Comms](https://todoist.com/comms) | Successor to Twist | Full page |
+| [Threads in Todoist Comms (help, German page)](https://www.todoist.com/de/help/comms/messaging/introduction-to-threads-in-todoist-comms-uNFG1Rri3) | How threads, notify and conclude work | Full page |
+| [TickTick features](https://ticktick.com/features) | Feature list | Full page |
+| [TickTick Premium](https://ticktick.com/upgrade) | Price and limits | Full page |
+| [Any.do full description](https://ru.any.do/llms-full.txt) | Plans, platforms, integrations, AI | Full page |
+| [Evernote plans](https://evernote.com/compare-plans) | Limits and features by plan | Full page; prices not shown in text |
+| [Evernote improvements, first half of 2026](https://evernote.com/blog/115-improvements-since-v11) | Recent features | Full page |
+| [Evernote pricing (eesel, June 2026)](https://www.eesel.ai/blog/evernote-pricing) | Prices from a third party | Full page |
+| [BusyMac on Reminders and CalDAV](https://www.busymac.com/docs/faqs/112990-reminders-in-ios-13-and-macos-catalina-drops-support-for-caldav) | Upgraded Reminders no longer use CalDAV | Full page |
+| [9to5Google on Keep reminders](https://9to5google.com/2026/01/15/google-keep-reminders-migration-tasks-wide/) | Keep reminders moving to Tasks | Headline only |
 
 ## Sources that could not be opened
 
