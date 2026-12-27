@@ -1,70 +1,58 @@
 # Founder Decisions
 
-Decisions only the founder can make. Each has a recommendation. Nothing starts until the first three are answered.
+Decisions only the founder can make. The first table records what has been decided. The rest need an answer.
 
-## Needed now
+## Decided on 27 December 2026
 
-### 1. What should Zodrac be built on?
+These are **preliminary directions, not final architecture approval**.
 
-**Not ready to decide.** The original list of 20 applications still has to be scored. The current lean is the first row.
+| Topic | Decision | Where it is applied |
+| --- | --- | --- |
+| Foundation | An independent Zodrac core with selective reuse of compatible open-source parts | [New core](./05-build-approaches/new-core.md), [inventory](./05-build-approaches/component-inventory.md) |
+| Feed | A Memos-style feed is the heart of the product. Original posts stay as the source, subject to the person's own deletion and retention choices | [Feed](./16-feed/), [deletion rules](./11-architecture/capabilities.md#deletion-and-retention) |
+| Primary audience | Adults with ADHD, and professionals with demanding workloads | [Vision](./01-product-vision/) |
+| Secondary audience | Families, teams and organizations | [Teams](./09-teams-and-reporting/) |
+| License | MIT preferred | [Licensing](./15-licensing/) |
+| Distribution | Open-source self-hosting first | [Architecture](./11-architecture/) |
+| Development | AI-assisted, supervised by the founder, with human review | [Effort](./05-build-approaches/effort-with-ai.md) |
+| Interviews | Paid interviews deferred | [Roadmap](./13-roadmap/) |
+| First validation | The founder's own daily use, then outside testers | [Roadmap](./13-roadmap/#stage-2-personal-use) |
+| First platform | Responsive web app. Mobile, AI and MCP architecture planned from the first day | [Stack](./11-architecture/technology-stack.md) |
+| Undated tasks | Three returning tasks a day by default, adjustable by the person | [Undated tasks](./06-capture-tasks-notes/undated-tasks.md) |
+| Apple | Integration is a critical requirement | [Apple integration](./07-calendar-reminders-focus/apple-integration.md) |
+| Limits | No implementation, scaffolding, fork, deployment, paid service or merge without approval | [Plan](./PLAN.md) |
 
-| Option | Result |
-| --- | --- |
-| **New core, reusing MIT parts (current lean)** | Built around the feed. Needs a committed developer for about a year |
-| Extend Memos | The feed exists on the first day. Tasks, planning, offline editing and phone apps must be added |
-| Extend tududi | Tasks exist on the first day. The feed and its links must be added |
+## Needed before any code
 
-The question that matters most is **who will build and maintain it**. Without a committed developer, extending Memos is more realistic. See the [decision matrix](./05-build-approaches/decision-matrix.md).
+### 1. Is the technology stack approved?
 
-### 2. Who comes first?
+**Recommended:** TypeScript throughout, with PostgreSQL on the server, React on the web, and React Native with Expo on phones. Go for the server is a very close second, and becomes the better choice if an experienced Go developer leads. See the [comparison](./11-architecture/technology-stack.md).
 
-**Recommended:** individual adults with ADHD or heavy workloads. Families and teams follow in version 2. Serving everyone at once would make the first release much larger.
+### 2. Who reviews the core?
 
-### 3. Are interviews approved before building?
+**Recommended:** name one experienced developer who reviews every change to sync, access rules, encryption and migrations. Founder supervision of AI-written code needs this skill beside it. Without such a person, choose a smaller scope or extend Memos.
 
-**Recommended:** yes, 8 to 12 paid conversations. Decide the budget and who will run them.
+### 3. Is the proof stage approved?
 
-## Needed before the MVP
+**Recommended:** yes, as the first step involving code. It is estimated at one to two person-months, and its code is thrown away. It answers whether offline sync, source links and iPhone behavior work as planned. **Nothing has been started.**
 
-### 4. Who builds and maintains it?
+## Needed before version 1
 
-Zodrac needs at least one responsible maintainer, and time or money for security updates. Without this, choose a smaller scope.
+### 4. Is a native iPhone app approved for version 1?
 
-### 5. Does Zodrac stay MIT?
+**Recommended:** yes. Apple Reminders cannot be reached any other way, and alarms through silent mode need a native app. It requires a paid Apple developer membership, which has not been started.
 
-**Recommended:** yes for now. This also affects decision 1: with AGPL-3.0, Vikunja becomes a real candidate. MIT lets others offer hosted copies without sharing changes. AGPL-3.0 prevents that, but discourages some companies. See the [license review](./15-licensing/).
+### 5. May the project run a small push relay?
 
-### 6. Will there be a paid service?
+**Recommended:** yes, forwarding encrypted IDs only, optional for each owner. Without it, self-hosted servers cannot send native push notifications through one shared app.
 
-**Recommended:** publish the self-hosted version first, and decide later. A hosted service adds legal duties for sensitive data.
+### 6. How will ten years of upkeep be paid for?
 
-### 7. Is the first release a web app?
-
-**Recommended:** yes for the first test, with iPhone and Android apps planned from the start. Native apps are part of the long-term design, but building them before the idea is tested would delay the first users.
-
-### 8. Should the first test have no AI?
-
-**Recommended:** yes for the MVP core. AI suggestions arrive in version 1. The public description, "personal AI assistant", would run ahead of the product until then, so it must be labeled clearly as planned.
-
-### 9. Is the undated task rule right?
-
-**Recommended starting point:** up to three returning tasks a day, rests of 3 to 60 days, and no automatic deletion. See [undated tasks](./06-capture-tasks-notes/undated-tasks.md).
+**Recommended:** decide before the public release. Options are donations, sponsorship, paid support, or an optional hosted service. A hosted service brings legal duties for sensitive data.
 
 ## Can wait
 
 - When Arabic is released. Recommended: version 1, with right-to-left layout considered from the start.
 - Trademark search for the name. Recommended before spending on branding.
 - The legal owner named in the license.
-
-## Information needed
-
-- The original list of 20 open-source applications.
-- The rest of the original master prompt, which ended after section 1.
-
-## Record
-
-| # | Decision | Date |
-| --- | --- | --- |
-| 1 | Open. On 27 December 2026 the founder asked for a [detailed comparison](./05-build-approaches/foundation-comparison.md) first, and then a second research phase. No trial or implementation | |
-| Feed | **Decided:** a Memos-style feed is a mandatory architectural requirement, and original posts stay as the source | 27 December 2026 |
-| 2 to 9 | Open | |
+- Terms for outside contributors. Recommended before accepting the first one.

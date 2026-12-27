@@ -1,24 +1,32 @@
 # Research Progress
 
-**27 December 2026: the second research phase is written, except for the founder's original list of 20 applications, which has not been received.** No implementation has started.
+**27 December 2026: every document in the requested scope is written and ready for the founder's review.** Some vendor screenshots are missing. No implementation has started.
 
-| Area | State |
-| --- | --- |
-| Memos, competitors, licenses | Done from code, documentation and vendor pages |
-| ADHD and high workload | Done; 18 topic documents |
-| Feature catalog, design, architecture, AI, security | Done as proposals |
-| First build comparison, roadmap | Done |
-| The feed, code review of five candidates, new core, reuse, effort, rankings | Done |
-| Original list of 20 applications | **Waiting for the list** |
+| Area | State | Where |
+| --- | --- | --- |
+| Original 20 applications | Done: one profile each, scored | [Profiles](./02-competitors/apps/), [scores](./05-build-approaches/decision-matrix.md#the-original-20) |
+| Commercial benchmarks, Evernote and Twist | Done from vendor pages | [Profiles](./02-competitors/apps/) |
+| Memos | Done; dedicated section kept | [Memos](./03-memos/) |
+| Screenshot library | **Partly done**: 119 images from projects with a stated license | [Total Screenshots](./Total%20Screenshots/) |
+| Feed | Done as a proposal | [Feed](./16-feed/) |
+| Architecture for 20 capabilities | Done as a proposal | [Capabilities](./11-architecture/capabilities.md) |
+| Apple integration | Done from documentation; not tested on devices | [Apple](./07-calendar-reminders-focus/apple-integration.md) |
+| Technology comparison | Done, with a recommendation | [Stack](./11-architecture/technology-stack.md) |
+| Component inventory | Done: 43 components | [Inventory](./05-build-approaches/component-inventory.md) |
+| Feature catalog | Done: 223 features | [Catalog](./04-feature-catalog/) |
+| Roadmap and risk register | Done | [Roadmap](./13-roadmap/), [risks](./17-risk-register/) |
+| ADHD and high workload | Done; 18 topic documents | [Research](./20-adhd-and-high-workload/) |
+| Founder decisions | Recorded; six questions open | [Decisions](./FOUNDER-DECISIONS.md) |
 
 ## Not done
 
-- No product was installed or tested. The live demos were blocked in the research environment.
-- No interviews or usability tests.
+- No product was installed or tested. Findings come from code, documentation and vendor pages.
+- Screenshots from Plane, Vikunja, Redmine and the commercial products. Their sites were blocked in the research environment. The folder lists each one.
+- No test on an Apple device.
+- No interviews or usability tests. Paid interviews are deferred by the founder.
 - No legal or trademark review.
 - Some papers could not be opened. They are listed in [Sources](./SOURCES.md).
-- The brief was incomplete after its first section.
 
 ## Next
 
-Founder review of [open decisions](./FOUNDER-DECISIONS.md). Implementation needs written approval.
+The founder reviews the [executive summary](./EXECUTIVE-SUMMARY.md) and the [open decisions](./FOUNDER-DECISIONS.md). Any step that involves code needs written approval.

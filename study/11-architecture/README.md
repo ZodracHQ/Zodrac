@@ -2,7 +2,10 @@
 
 > The feed became the center of the design on 27 December 2026. For the current shape, read [a new core](../05-build-approaches/new-core.md) and the [feed data model](../16-feed/#data-model). This page still covers operations, quality targets and general principles.
 
-A target shape that suits either leading option in [build approaches](../05-build-approaches/). No technology has been selected.
+- [Architecture for each capability](./capabilities.md)
+- [Technology stack comparison and recommendation](./technology-stack.md)
+
+The direction is an independent core with selective reuse. It is preliminary. No technology has been selected.
 
 ## Principles
 
@@ -76,7 +79,7 @@ A shared `ITEM` base gives everything one identity, owner, history and trash. Ea
 | Suits | One person or a family | Teams |
 | Vector search | Extension or in memory | Mature extension |
 
-Supporting both costs testing time forever. Memos supports several, and tududi moved to PostgreSQL only. **Recommendation:** choose one for the MVP. If tududi is the base, that is PostgreSQL in the same Docker file. For a new core, SQLite gives the simplest personal installation.
+Supporting both costs testing time forever. Memos supports several, and tududi moved to PostgreSQL only. **Recommendation:** PostgreSQL on the server and SQLite on devices. See the [stack comparison](./technology-stack.md#postgresql-and-sqlite).
 
 ## Offline and sync
 
@@ -90,7 +93,7 @@ The Memos design rules out offline editing for now, and tududi uses last-write-w
 
 ## Clients
 
-Start with an installable web app. Two known limits on iPhone affect the core promise: web push needs Home Screen installation, and web apps cannot appear in the share sheet. Decide on a native app after the MVP, using evidence on missed reminders and slow capture.
+Start with an installable web app. Two known limits on iPhone affect the core promise: web push needs Home Screen installation, and web apps cannot appear in the share sheet. A native app is needed for Apple Reminders and dependable alarms, and is planned for version 1. See [Apple integration](../07-calendar-reminders-focus/apple-integration.md).
 
 ## Operations
 

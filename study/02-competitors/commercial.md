@@ -43,6 +43,12 @@ The TickTick figures come from a third-party article. For Tiimo, a competitor's 
 
 Cozi, FamilyWall and TimeTree offer shared calendars and lists, with paid plans of $39 to $79 a year ([Family organizer comparison](https://gethomsy.com/blog/comparisons/best-family-organizer-apps-2026), written by a competitor). Vikunja's hosted family plan is 99 euros a year for five people ([Vikunja pricing](https://vikunja.io/pricing/)).
 
+## Profiles of the benchmark products
+
+[Todoist](./apps/todoist.md), [Any.do](./apps/any-do.md), [TickTick](./apps/ticktick.md), [Apple Reminders](./apps/apple-reminders.md), [Google Tasks](./apps/google-tasks.md), [Evernote](./apps/evernote.md) and [Twist](./apps/twist.md) each have a full profile.
+
+**Twist closes on 1 March 2027.** Its maker is replacing it with Todoist Comms, so an integration with Twist is not worth planning. Its idea of titled threads that end with a written result is still worth adopting.
+
 ## Not reviewed
 
-Things, Structured, Microsoft To Do, Google Tasks, Apple Reminders, Any.do, Asana, ClickUp and Linear. Apple Reminders and Google Tasks matter most, because they are free and already on the user's phone.
+Things, Structured, Microsoft To Do, Asana, ClickUp and Linear.

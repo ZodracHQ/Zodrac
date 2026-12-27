@@ -1,145 +1,61 @@
 # Feature Catalog
 
-One list of every planned capability. **Nothing here is implemented in Zodrac.**
+**223 features in 11 modules**, gathered from the original 20 applications, the commercial benchmarks, Memos, tududi and the other projects studied. Duplicates were merged. **Nothing here is implemented in Zodrac, and a place in this list is not a promise to build it.**
 
-- **Phase:** MVP, V1, V2 or Later. See the [roadmap](../13-roadmap/).
-- **For:** I individuals, F families, T teams, E enterprise.
-- **Memos** and **tududi:** Yes, Part, No, or ? when not found in the material read. This is what each project has today, from its documentation and code at the commits studied.
-- **Req:** numbers from the [product principles](../20-adhd-and-high-workload/recommended-product-principles.md).
+## Modules
 
-## Capture
+| Module | Features | MVP | V1 | V2 | Later |
+| --- | --- | --- | --- | --- | --- |
+| [Capture](./capture.md) | 14 | 5 | 5 | 3 | 1 |
+| [Feed](./feed.md) | 20 | 5 | 8 | 7 | 0 |
+| [Tasks](./tasks.md) | 28 | 8 | 13 | 6 | 1 |
+| [Notes and knowledge](./notes.md) | 18 | 2 | 8 | 5 | 3 |
+| [Planning](./planning.md) | 16 | 3 | 9 | 4 | 0 |
+| [Calendar and reminders](./calendar-and-reminders.md) | 23 | 5 | 11 | 5 | 2 |
+| [Focus and recovery](./focus.md) | 12 | 3 | 5 | 3 | 1 |
+| [Projects, people and habits](./projects-people-habits.md) | 21 | 1 | 10 | 8 | 2 |
+| [Assistant and automation](./assistant.md) | 20 | 0 | 12 | 7 | 1 |
+| [Families, teams and organizations](./teams.md) | 16 | 1 | 0 | 10 | 5 |
+| [Platform, security and access](./platform.md) | 35 | 15 | 11 | 6 | 3 |
+| **Total** | **223** | **48** | **92** | **64** | **19** |
 
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAP-1 | Quick text inbox | MVP | All | Yes | Yes | R-01 |
-| CAP-2 | Offline capture | MVP | All | Yes | Part | R-02 |
-| CAP-3 | Share from other apps | MVP | All | No | Part | R-01 |
-| CAP-4 | Voice to items | V1 | All | Part | ? | R-01, R-15 |
-| CAP-5 | Plain-language dates | MVP | All | No | Yes | R-01 |
-| CAP-6 | Email and chat bot capture | V1 | All | Part | Part | R-01 |
-| CAP-7 | Photo and document to items | V2 | All | No | ? | R-15 |
+## How to read an entry
 
-## Feed
+| Field | Meaning |
+| --- | --- |
+| ID | Stable. The first 76 keep their earlier numbers |
+| Seen in | Products where the feature was found in the material read. "Partly" means a limited form. "Proposed" and "Research" mean no reviewed product showed it |
+| ADHD relevance | High, Medium or Low. **This is a judgment**, based on the [requirements](../20-adhd-and-high-workload/recommended-product-principles.md), and not proof of benefit |
+| Priority | Must, Should, Could, or Won't yet |
+| Needs | Features that must exist first |
+| Complexity | Small: under one person-week. Medium: one to three. Large: four to eight. Very large: more than eight. *Estimates* |
+| Phase | MVP, V1, V2 or Later. See the [roadmap](../13-roadmap/) |
+| Accepted when | A test that decides whether it is finished |
 
-Added on 27 December 2026 as a core requirement. See [the feed](../16-feed/).
+## What stands out
 
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| FED-1 | Personal timeline in time order, with an end | MVP | All | Yes | No | R-01 |
-| FED-2 | Records linked to the exact words of a post | MVP | All | No | No | R-03 |
-| FED-3 | Threads, references, tags and reactions | V1 | All | Yes | Part | |
-| FED-4 | Voice, image and document posts | V1 | All | Yes | Part | R-01 |
-| FED-5 | Suggested records from posts | V1 | All | No | Part | R-15 |
-| FED-6 | Finding forgotten commitments | V1 | All | No | No | R-03 |
-| FED-7 | Sharing a post with chosen people | V2 | All | Part | No | R-23 |
-| FED-8 | Separate family, team and organization feeds | V2 | F, T, E | Yes | No | R-23 |
+- 108 of 223 features have high relevance for adults with ADHD. 31 of those are in the MVP.
+- The MVP has 48 features. 16 are small. The roadmap delivers them in two steps.
+- **Rarely or never seen elsewhere:** FED-2, FED-6, FED-9, TSK-2, PLN-4, FOC-2 and ENT-4. These carry the product idea.
+- **Common everywhere, so expected:** lists, projects, dates, search, repeats and calendar views. They bring no advantage, but their absence would drive people away.
+- **Deliberately not planned now:** chat, sprints, whiteboards, custom fields, public pages and group ranking. They serve large teams, or add noise.
 
-## Tasks
+## Merged duplicates
 
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| TSK-1 | Independent tasks with optional fields | MVP | All | No | Yes | R-01 |
-| TSK-2 | Undated tasks that always return | MVP | All | No | Part | R-03, R-04 |
-| TSK-3 | First step and "make it smaller" | MVP | All | No | Part | R-06 |
-| TSK-4 | Separate due and "do on" dates | MVP | All | No | Yes | R-17 |
-| TSK-5 | Estimate ranges and history | V1 | All | No | Part | R-10 |
-| TSK-6 | Recurring tasks | V1 | All | No | Yes | R-13 |
-| TSK-7 | Waiting for someone | V1 | All | No | Yes | R-03 |
-| TSK-8 | If-then plans | V1 | I | No | ? | R-07 |
-| TSK-9 | Let go, restore and 30-day trash | MVP | All | Part | ? | R-20 |
+| Kept as | Includes |
+| --- | --- |
+| CAP-1 | Quick add, inbox, intake, brain dump |
+| TSK-10 | Sub-items, child items, nested to-dos |
+| TSK-15 | Defer, wait, snooze until, start date used as hiding |
+| TSK-19 | Smart lists, filters, saved views, queries |
+| PLN-1 | Today, My Day, daily focus, "one thing" |
+| REM-3 | Constant, nonstop and persistent reminders |
+| FED-18 | Activity, history, audit trail for people |
+| AI-7 | Rules, automatic actions, automations |
+| TEA-1 | Workspaces, organizations, teams, Spaces |
 
-## Notes and knowledge
+## Limits
 
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| NOT-1 | Independent Markdown notes | MVP | All | Yes | Yes | R-01 |
-| NOT-2 | Links between notes, tasks, people and events | V1 | All | Part | Part | R-08 |
-| NOT-3 | Attachments | V1 | All | Yes | Yes | |
-| NOT-4 | Text search | MVP | All | Yes | Yes | R-03 |
-| NOT-5 | Search by meaning | V1 | All | Yes | ? | R-15 |
-| NOT-6 | Import from Memos, Todoist, TickTick and CSV | V1 | All | Part | Part | |
-| NOT-7 | Long documents with live co-editing | Later | T, E | No | ? | |
-
-## Planning and time
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLN-1 | One Now item with a short day plan | MVP | All | No | Yes | R-05 |
-| PLN-2 | Reason shown for each suggestion | MVP | All | No | ? | R-17 |
-| PLN-3 | Capacity check | V1 | All | No | Part | R-11 |
-| PLN-4 | Calm replan after missed days | MVP | All | No | Part | R-16 |
-| PLN-5 | AI draft of the day | V1 | All | No | Yes | R-15 |
-| PLN-6 | Contexts | V1 | All | Part | Yes | R-21 |
-
-## Calendar and reminders
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| CAL-1 | Read external calendars | MVP | All | No | Yes | R-11 |
-| CAL-2 | Publish a feed of planned blocks | V1 | All | No | ? | |
-| CAL-3 | Two-way CalDAV for events and tasks | V1 | All | No | Part | |
-| CAL-4 | Two-way Google and Microsoft | V2 | All | No | No | |
-| REM-1 | Digest and at-the-time reminders | MVP | All | No | Part | R-12 |
-| REM-2 | Snooze and adaptive reminders | V1 | All | No | ? | R-13 |
-| REM-3 | Critical reminders on several channels | V1 | All | No | Part | R-12 |
-| REM-4 | Location reminders | Later | I, F | No | ? | R-23 |
-
-## Focus and recovery
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| FOC-1 | One-button focus session | MVP | I | No | Part | R-05, R-09 |
-| FOC-2 | Saved place and resume card | MVP | I | No | ? | R-08 |
-| FOC-3 | Capture during focus | MVP | I | No | ? | R-01 |
-| FOC-4 | Shared focus sessions | V2 | I, T | No | ? | R-24 |
-
-## Projects, people and habits
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| PRJ-1 | Simple projects | MVP | All | No | Yes | R-18 |
-| PRJ-2 | Goals and areas | V1 | All | No | Yes | R-18 |
-| PRJ-3 | Activity history | V1 | All | No | Part | R-08 |
-| PEO-1 | Contacts linked to tasks and notes | V1 | All | No | Yes | R-23 |
-| PEO-2 | Follow-up suggestions | V2 | All | No | ? | R-15 |
-| HAB-1 | Flexible habits with pause days | V1 | I, F | No | Yes | R-14 |
-
-## Assistant and automation
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| AI-1 | Choice of provider, including local | V1 | All | Yes | Yes | R-23 |
-| AI-2 | Suggestions with preview and undo | V1 | All | Part | Part | R-15 |
-| AI-3 | Personal memory the user can read and edit | V1 | I | No | Part | R-23 |
-| AI-4 | MCP server | V1 | All | Yes | Yes | R-15 |
-| AI-5 | MCP client | V2 | All | No | ? | R-15 |
-| AI-6 | Signed webhooks | V1 | T, E | Yes | Yes | |
-| AI-7 | Automation rules | V2 | All | No | ? | R-15 |
-
-## Families, teams and enterprise
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| TEA-1 | Shared spaces with roles | V2 | F, T, E | Yes | Yes | R-23 |
-| TEA-2 | Assign and hand over | V2 | F, T, E | No | Yes | R-24 |
-| TEA-3 | Members without email | V2 | F | ? | Yes | |
-| TEA-4 | Organizational memory | Later | T, E | Part | Part | R-23 |
-| TEA-5 | Private and shared reports | V2 | All | Part | Yes | R-23 |
-| ENT-1 | Single sign-on | V2 | T, E | Yes | Yes | |
-| ENT-2 | Audit log, provisioning and retention | Later | E | No | Part | |
-
-## Platform
-
-| ID | Feature | Phase | For | Memos | tududi | Req |
-| --- | --- | --- | --- | --- | --- | --- |
-| PLT-1 | Simple Docker installation | MVP | All | Yes | Yes | |
-| PLT-2 | Automatic, tested backups | MVP | All | Part | Yes | R-02 |
-| PLT-3 | Full export in open formats | MVP | All | Part | Yes | |
-| PLT-4 | Installable web app | MVP | All | Yes | Yes | R-19 |
-| PLT-5 | Offline editing and sync | V1 | All | No | Part | R-02 |
-| PLT-6 | Native mobile app | Decide after MVP | All | ? | ? | R-12 |
-| PLT-7 | English and Arabic, right to left | V1 | All | Part | Part | R-19 |
-
-## Reading the table
-
-The MVP has 26 of the 76 features. That is still a lot for a first release, and the [roadmap](../13-roadmap/) splits it into two steps. Most MVP features outside the feed already exist in tududi. The ones that make Zodrac different are FED-2, TSK-2, PLN-2, PLN-4, FOC-2 and FOC-3.
+- Features come from documents and source code. Products were not used hands-on.
+- A product missing from "Seen in" may still have the feature.
+- Complexity assumes the [recommended stack](../11-architecture/technology-stack.md) and an experienced developer.

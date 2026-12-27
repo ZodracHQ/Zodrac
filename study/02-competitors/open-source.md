@@ -1,6 +1,6 @@
 # Open-Source Products
 
-> These 20 projects were chosen for this study. **They are not the founder's original list of 20**, which was in the part of the brief that has not been received. They will stay as supplementary research once that list arrives. Huly and several feed-style projects were added later, in the [code review](../05-build-approaches/code-review.md) and [the feed](../16-feed/).
+> These 20 projects were chosen for the first phase and are kept as supplementary research. **The founder's own list of 20 is covered separately**, with one [profile for each application](./apps/) and [scores](../05-build-approaches/decision-matrix.md#the-original-20). Six projects appear in both.
 
 License files and latest commits were read from each repository on 2026-12-27.
 

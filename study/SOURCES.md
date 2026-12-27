@@ -134,8 +134,34 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Huly self-hosting guide](https://github.com/hcengineering/huly-selfhost) | System requirements | Full text; copy of 2026-11-03 |
 | [Apple Reminders guide](https://support.apple.com/en-ph/102484) | Reminders features and limits | Full page |
 | [Apple forum: sections and subtasks in EventKit](https://developer.apple.com/forums/thread/820848) | Apple engineer: no API for subtasks (April 2026) | Full thread |
+| [Apple forum: tags in EventKit](https://developer.apple.com/forums/thread/858636) | Tags not available, according to a developer | Full thread; one developer post without an Apple answer |
+| [Apple EKEventStore reference](https://developer.apple.com/documentation/eventkit/ekeventstore.md) | Access to calendars and reminders on the device | Full page |
+| [Apple Support 121539: iCloud data in other apps](https://support.apple.com/en-us/121539) | Sign-in for Mail, Calendar and Contacts in supported apps | Full page |
+| [Apple forum: OAuth for iCloud, pilot](https://developer.apple.com/forums/thread/825772) | Apple engineer confirms a pilot programme | Full thread |
+| [Apple AlarmKit guide](https://developer.apple.com/documentation/alarmkit/scheduling-an-alarm-with-alarmkit.md) | Alarms that override silent mode and Focus, iOS 26 | Full page |
+| [Apple forum: AlarmKit FAQ](https://developer.apple.com/forums/thread/797158) | Limits and persistence | Full thread |
+| [Apple forum: AlarmKit from a push](https://developer.apple.com/forums/thread/863185) | Apple staff: not supported from a notification extension | Full thread |
+| [Apple: web push for web apps](https://developer.apple.com/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers.md) | Requirements and limits | Full page |
+| [Apple: background updates](https://developer.apple.com/documentation/usernotifications/pushing-background-updates-to-your-app.md) | Delivery not guaranteed; two or three an hour | Full page |
+| [Apple forum: iOS background limits](https://developer.apple.com/forums/thread/685525) | No guaranteed background execution | Full thread |
+| [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) | Rules 4.2, 4.5.4, 4.7 and 5.1.2 | First 100,000 characters |
+| [Apple: time-sensitive notifications](https://developer.apple.com/documentation/usernotifications/unnotificationinterruptionlevel/timesensitive) | Interruption level | Summary only |
+| [MDN: storage limits and eviction](https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria) | Safari deletes script data after seven days without use | Full page |
+| [Tasks.org iCloud guide](https://tasks.org/docs/caldav_icloud) | Apple Reminders lists not compatible after the upgrade | Full page |
 | [Google Tasks API reference](https://developers.google.com/tasks/reference/rest/v1/tasks) | Time of a due date is discarded | Full page |
 | [Google Tasks API release notes](https://developers.google.com/workspace/tasks/release-notes.md) | MCP server and deadline field, late 2026 | Full page |
+| [SWE-bench Multilingual](https://www.swebench.com/multilingual) | Rates of solved issues by language for one 2025 model | Results section |
+| [Multi-SWE-bench](https://arxiv.org/abs/2504.02605) | A second benchmark by language, with a different order | Results tables |
+| [Stack Overflow survey 2026](https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/) | Language use among developers | Search result and summary |
+| [Electric guide to writes](https://electric.ax/docs/sync/guides/writes.md) | Reads are synced; the application handles writes | Full page |
+| [When to use Zero](https://zero.rocicorp.dev/docs/when-to-use) | No offline writes; TypeScript clients only | Full page |
+| [Expo Calendar](https://docs.expo.dev/versions/latest/sdk/calendar/) | Calendar and Reminders access from React Native | Full page |
+| [Expo Widgets](https://docs.expo.dev/versions/v58.0.0/sdk/widgets/) | Widgets and Live Activities from React Native | Full page |
+| [When to use SQLite](https://sqlite.org/whentouse.html) | One writer at a time; suitable load | Full page |
+| [Flutter web FAQ](https://docs.flutter.dev/platform-integration/web/faq) | Suits app-like pages, not text-rich documents | Full page |
+| [Flutter iOS app extensions](https://docs.flutter.dev/platform-integration/ios/app-extensions) | Extensions need Swift targets | Full page |
+| [Node.js release schedule change](https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule) | One major a year, each with long-term support | Full page |
+| [PostgreSQL versioning policy](https://www.postgresql.org/support/versioning/) | Five years of support for each major version | Full page |
 
 ## Grade V
 
@@ -176,6 +202,8 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Evernote pricing (eesel, June 2026)](https://www.eesel.ai/blog/evernote-pricing) | Prices from a third party | Full page |
 | [BusyMac on Reminders and CalDAV](https://www.busymac.com/docs/faqs/112990-reminders-in-ios-13-and-macos-catalina-drops-support-for-caldav) | Upgraded Reminders no longer use CalDAV | Full page |
 | [9to5Google on Keep reminders](https://9to5google.com/2026/01/15/google-keep-reminders-migration-tasks-wide/) | Keep reminders moving to Tasks | Headline only |
+| [PowerSync relicensing notice](https://www.powersync.com/blog/new-open-era-for-powersync) | Service moved to Apache-2.0 on 3 November 2026 | Full page |
+| [Fastify benchmarks](https://fastify.dev/benchmarks/) | Requests per second for Node.js frameworks | Full page |
 
 ## Sources that could not be opened
 

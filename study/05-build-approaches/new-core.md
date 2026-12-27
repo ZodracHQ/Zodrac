@@ -60,7 +60,7 @@ flowchart TB
 
 ## Choices to settle later
 
-These are starting positions to test, not selections.
+These are starting positions to test, not selections. The full comparison is in the [technology stack](../11-architecture/technology-stack.md).
 
 | Question | Leaning | Why | Main alternative |
 | --- | --- | --- | --- |

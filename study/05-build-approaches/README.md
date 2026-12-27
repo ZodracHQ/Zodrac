@@ -1,6 +1,6 @@
 # Build Approaches
 
-**Status: under evaluation. Nothing has been selected, forked or built.**
+**Status: planning. Nothing has been forked or built.**
 
 ## Second phase: with the feed as a requirement
 
@@ -9,10 +9,11 @@
 | [Decision matrix and rankings](./decision-matrix.md) | Which option is strongest, and how sure are we? |
 | [Code review](./code-review.md) | What does the source of the five candidates show? |
 | [A new core](./new-core.md) | What would Zodrac look like if designed from the start? |
-| [Component reuse](./component-reuse.md) | What can be reused, integrated or reimplemented? |
+| [Component inventory](./component-inventory.md) | Which 43 parts to reuse, adapt, connect, rebuild or write, with exact source locations |
+| [Component reuse](./component-reuse.md) | What do the licenses allow? |
 | [Effort with AI](./effort-with-ai.md) | What would each route cost? |
 
-**Current lean:** an independent core that reuses MIT parts, with a Memos-style feed at its center. This replaces the recommendation below.
+**Preliminary direction, agreed by the founder on 27 December 2026:** an independent core with selective reuse of compatible parts, and a Memos-style feed at its center. It is not a final architecture approval. It replaces the recommendation below.
 
 ---
 

@@ -82,14 +82,19 @@ All research and planning documentation is in the [study directory](./study/).
 - [Research Plan](./study/PLAN.md)
 - [Research Progress](./study/PROGRESS.md)
 - [Competitive Analysis](./study/02-competitors/)
+- [Application Profiles](./study/02-competitors/apps/) and [Total Screenshots](./study/Total%20Screenshots/)
 - [Memos Deep Dive](./study/03-memos/)
 - [The Feed](./study/16-feed/)
 - [Foundation Decision Matrix](./study/05-build-approaches/decision-matrix.md)
 - [Feature Catalog](./study/04-feature-catalog/)
+- [Technology Stack](./study/11-architecture/technology-stack.md)
+- [Component Inventory](./study/05-build-approaches/component-inventory.md)
+- [Apple Integration](./study/07-calendar-reminders-focus/apple-integration.md)
 - [ADHD and High Workload](./study/20-adhd-and-high-workload/)
 - [Product Roadmap](./study/13-roadmap/)
+- [Risk Register](./study/17-risk-register/)
 
-Several foundations are being evaluated, including a new core. No final architecture has been selected.
+The preliminary direction is an independent core with selective reuse of compatible open-source parts. It is not a final architecture approval.
 
 Zodrac is a productivity project. It is not a medical device and does not diagnose or treat ADHD.
 
