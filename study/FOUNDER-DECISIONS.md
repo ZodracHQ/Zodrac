@@ -12,7 +12,7 @@ Decisions only the founder can make. Each has a recommendation. Nothing starts u
 | New core from the start | Full freedom, but the longest wait before anyone can use it |
 | Extend Memos | Keeps the original idea, but most of the product must be added to a notes app |
 
-This changes the original idea of building on Memos. The reasons are in [build approaches](./05-build-approaches/).
+This changes the original idea of building on Memos. The full case is in the [foundation comparison](./05-build-approaches/foundation-comparison.md).
 
 ### 2. Who comes first?
 
@@ -30,7 +30,7 @@ Zodrac needs at least one responsible maintainer, and time or money for security
 
 ### 5. Does Zodrac stay MIT?
 
-**Recommended:** yes for now. MIT lets others offer hosted copies without sharing changes. AGPL-3.0 prevents that, but discourages some companies. See the [license review](./15-licensing/).
+**Recommended:** yes for now. This also affects decision 1: with AGPL-3.0, Vikunja becomes a real candidate. MIT lets others offer hosted copies without sharing changes. AGPL-3.0 prevents that, but discourages some companies. See the [license review](./15-licensing/).
 
 ### 6. Will there be a paid service?
 
@@ -62,4 +62,5 @@ The rest of the original master prompt, which ended after section 1.
 
 | # | Decision | Date |
 | --- | --- | --- |
-| 1 to 9 | Open | |
+| 1 | Open. On 27 December 2026 the founder asked for a [detailed comparison](./05-build-approaches/foundation-comparison.md) first, with no trial or implementation yet | |
+| 2 to 9 | Open | |

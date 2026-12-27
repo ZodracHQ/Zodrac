@@ -110,6 +110,10 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [WebKit: Declarative Web Push](https://webkit.org/blog/16535/meet-declarative-web-push/) | Push without a service worker | Full text |
 | [MCP 2026-07-28 changes](https://modelcontextprotocol.io/specification/2026-07-28/changelog) | Protocol changes | Full text |
 | [MCP security best practices](https://modelcontextprotocol.io/specification/draft/basic/security_best_practices) | Attacks and mitigations | Full text |
+| [tududi Kubernetes docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/22-kubernetes.md) | Running tududi with one replica | Partial |
+| [tududi hosted mode docs](https://github.com/chrisvel/tududi/blob/1d514ad280aeadbeebf4d746b417b0c9fbb80d33/docs/17-hosted-mode.md) | How its paid service differs | Partial |
+| [Vikunja changelog](https://vikunja.io/changelog) | Release dates and features | Summary of releases 2.5 to 2.9; copy of 2026-12-26 |
+| [Super Productivity assistant docs](https://super-productivity.com/docs/how-to/connect-an-ai-assistant/) | Desktop-only MCP access | Full text |
 
 ## Grade V
 
@@ -129,6 +133,9 @@ A grade describes the type of source, not how certain a conclusion is. Findings 
 | [Akiflow pricing](https://akiflow.com/pricing) | Plans | Page, copy of 2026-12-26 |
 | [Notion pricing](https://www.notion.com/pricing) | Plans | Page, copy of 2026-12-26 |
 | [Family organizer comparison](https://gethomsy.com/blog/comparisons/best-family-organizer-apps-2026) | Cozi, FamilyWall, TimeTree and others | Full text; written by a competitor |
+| [Vikunja Pro announcement](https://vikunja.io/changelog/vikunja-2.4.0-pro-and-a-new-api) | Paid features and license | Full text |
+| [Vikunja iPhone app listing](https://apps.apple.com/us/app/vikunja/id6751271029) | Unofficial mobile client | Store page; copy of 2026-12-15 |
+| [Moe Memos app listing](https://apps.apple.com/app/moe-memos/id1643902185) | Third-party Memos app | Found in search; page not opened |
 
 ## Sources that could not be opened
 

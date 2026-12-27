@@ -25,6 +25,8 @@ License files and latest commits were read from each repository on 2026-12-27.
 | [Khoj](https://github.com/khoj-ai/khoj) | AGPL-3.0 | 2026-12-19 | AI over personal documents; its README says maintenance mode |
 | [Mem0](https://github.com/mem0ai/mem0) | Apache-2.0 | 2026-12-16 | Memory layer for AI |
 
+The [foundation comparison](../05-build-approaches/foundation-comparison.md#why-tududi-out-of-20-candidates) gives the reason each project was kept or set aside.
+
 ## tududi in detail
 
 tududi was not in the brief, and it is the most important finding of the competitive review.
@@ -42,7 +44,7 @@ tududi was not in the brief, and it is the most important finding of the competi
 
 **Weak points for Zodrac:**
 
-- One person accounts for 585 of the 705 commits since 27 June 2026, counting two author names that appear to be the same person. That is a serious dependency on one maintainer.
+- One person accounts for 585 of the 705 commits since 27 June 2026, counting two author names that appear to be the same person. That is a serious dependency on one maintainer, though Vikunja and Super Productivity are also led mainly by one person ([measurements](../05-build-approaches/foundation-comparison.md#project-measurements)).
 - It changes quickly. Version 2.0 dropped SQLite and requires PostgreSQL.
 - The backend is JavaScript, not TypeScript. The code totals about 343,000 lines, including tests.
 - It has a paid cloud service, so its maintainer would be a competitor as well as an upstream.
@@ -58,8 +60,8 @@ tududi was not in the brief, and it is the most important finding of the competi
 
 ## Super Productivity in detail
 
-It works without an account, stores data on the device and offers encrypted sync that can be self-hosted. It includes Pomodoro, Flowtime and countdown sessions, break reminders and an anti-procrastination helper. Its README says it is "built for one person's focused work, not team management". It is the best open-source reference for focus and offline behavior, and a poor base for families and teams.
+It works without an account, stores data on the device and offers encrypted sync that can be self-hosted. It includes Pomodoro, Flowtime and countdown sessions, break reminders and an anti-procrastination helper. Its README says it is "built for one person's focused work, not team management". A beta feature now shares projects through a separate service called Plainspace ([integration guide](https://github.com/johannesjo/super-productivity/blob/master/docs/wiki/3.07-Issue-Integration-Comparison.md)). It is the best open-source reference for focus and offline behavior, and a harder base for families and teams.
 
 ## Vikunja and Leantime
 
-Both are strong, and both use AGPL-3.0. Zodrac could connect to them through their APIs. Copying their code would require Zodrac to adopt the AGPL. Leantime's article on ADHD offers useful design ideas, including grouping, few notifications and goal-first structure, but cites no research ([Leantime on ADHD](https://leantime.io/?p=24502)).
+Both are strong, and both use AGPL-3.0. Vikunja has included its own MCP server since version 2.7 ([Vikunja changelog](https://vikunja.io/changelog)). Zodrac could connect to them through their APIs. Copying their code would require Zodrac to adopt the AGPL. Leantime's article on ADHD offers useful design ideas, including grouping, few notifications and goal-first structure, but cites no research ([Leantime on ADHD](https://leantime.io/?p=24502)).

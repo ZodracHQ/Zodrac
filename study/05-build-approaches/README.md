@@ -2,6 +2,8 @@
 
 **Status: recommendation awaiting the founder's decision. Nothing has been forked or built.**
 
+The [foundation comparison](./foundation-comparison.md) looks at tududi, Memos and a new core in detail, with measurements and cost ranges.
+
 ## Options
 
 | | Option | In short |

@@ -18,6 +18,7 @@ Product research for Zodrac. **Nothing described here has been built.**
 | [03 Memos](./03-memos/) | Is Memos a suitable base? |
 | [04 Feature catalog](./04-feature-catalog/) | What could Zodrac do, and when? |
 | [05 Build approaches](./05-build-approaches/) | Fork, extend or build? |
+| [Foundation comparison](./05-build-approaches/foundation-comparison.md) | tududi, Memos or a new core, and why not the others? |
 | [06 Capture, tasks and notes](./06-capture-tasks-notes/) | How do things get in and never get lost? |
 | [07 Calendar, reminders and focus](./07-calendar-reminders-focus/) | How does Zodrac handle time? |
 | [08 Projects, memory, people and habits](./08-projects-memory-people-habits/) | How is life organized? |

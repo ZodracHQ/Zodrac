@@ -37,7 +37,7 @@ These are product hypotheses. Research supports the problems behind them more st
 | Fork Memos | 2.50 | Too much missing |
 | Contribute to Memos | 2.30 | Outside its direction |
 
-The top two are close, and small changes in the assumptions reverse them. The trial is meant to settle that. See [build approaches](./05-build-approaches/).
+The top two are close, and small changes in the assumptions reverse them. The trial is meant to settle that. See [build approaches](./05-build-approaches/) and the detailed [foundation comparison](./05-build-approaches/foundation-comparison.md).
 
 ## What comes next
 
