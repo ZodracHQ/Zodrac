@@ -13,6 +13,7 @@ This page turns that rule into behavior that can be built and tested. The rule i
 
 ```mermaid
 stateDiagram-v2
+    direction LR
     [*] --> Inbox: captured
     Inbox --> Open: sorted, or 7 days pass
     Open --> Planned: chosen for a day
