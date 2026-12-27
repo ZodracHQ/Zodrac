@@ -54,7 +54,7 @@ The deepest personal task model, in a terminal.
 
 ## Interface
 
-Images without a stated license are linked, not copied: [Task list](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/live_demo.png), [Sorted report](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/sort.png), [Interactive shell](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/tasksh.png), [Dark theme](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/dark-256.png), [Light theme](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/light-256.png).
+These images are linked, not copied, because no license that allows copying was found: [Task list](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/live_demo.png), [Sorted report](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/sort.png), [Interactive shell](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/tasksh.png), [Dark theme](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/dark-256.png), [Light theme](https://github.com/GothenburgBitFactory/tw.org/blob/7d9f4e438a96bf3cdefd367f7791ac336d042820/static/images/light-256.png).
 
 ## Evidence
 

@@ -51,7 +51,7 @@ Simple personal lists that grew into family and team boards.
 
 ## Interface
 
-**No image could be stored.** These are vendor images, and the vendor sites were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [Team board with phone](https://www.any.do/), [Comments and WhatsApp reminders](https://www.any.do/), [Today list and grocery list](https://www.any.do/).
 
 ## Evidence
 

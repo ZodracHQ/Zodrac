@@ -51,7 +51,7 @@ Classic issue tracker for software teams.
 
 ## Interface
 
-**No image could be stored.** The project publishes its images on servers that were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [Issue list](https://www.redmine.org/projects/redmine/issues), [Roadmap](https://www.redmine.org/projects/redmine/roadmap), [Wiki page](https://www.redmine.org/projects/redmine/wiki/Features).
 
 ## Evidence
 

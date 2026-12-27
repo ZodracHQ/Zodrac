@@ -53,7 +53,7 @@ Self-hosted to-do app for people and teams.
 
 ## Interface
 
-**No image could be stored.** The project publishes its images on servers that were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [Overview](https://vikunja.io/_astro/01-task-overview.C06F5JRi_1iEUW6.png), [Project list](https://vikunja.io/_astro/02-task-list.D6f42-ar_Z1aamXE.png), [Gantt](https://vikunja.io/_astro/03-task-gantt.D9vRLjwN_SLeiE.png), [Table](https://vikunja.io/_astro/04-task-table.DosFprr4_1CH9Jq.png), [Board](https://vikunja.io/_astro/05-task-kanban.j2NbXre8_1XlU9X.png), [Task detail](https://vikunja.io/_astro/06-task-detail.Cg-WkB2M_2ifPON.png), [Quick actions](https://vikunja.io/_astro/07-quick-add.CB5GFYTC_Z1aRJtL.png), [Board with background](https://vikunja.io/_astro/08-task-kanban-background.Cl2r8olX_Z1bUEAe.png).
 
 ## Evidence
 

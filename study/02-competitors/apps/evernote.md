@@ -52,7 +52,7 @@ The classic place to keep everything.
 
 ## Interface
 
-**No image could be stored.** These are vendor images, and the vendor sites were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [Note with tasks and calendar](https://images.prismic.io/evernote/aOULcZ5xUNkB1rwQ_hero-mobile-hp.png?auto=format%2Ccompress&fit=max&w=1920), [Search with offline mode](https://images.prismic.io/evernote/aONj4J5xUNkB1jZ9_feature-search.png?auto=format%2Ccompress&fit=max&w=3840), [Shared note](https://images.prismic.io/evernote/aN_2OJ5xUNkB1dRX_feature-share.png?auto=format%2Ccompress&fit=max&w=3840), [Text taken from pictures](https://images.prismic.io/evernote/aN_2Np5xUNkB1dRU_feature-capture.png?auto=format%2Ccompress&fit=max&w=3840), [Home widgets](https://evernote.com/_next/image?url=%2Fimages%2Fsplit%2Fhome-widgets.webp&w=1920&q=75), [Meeting note linked to an event](https://evernote.com/_next/image?url=%2Fimages%2Fsplit%2Fcalendar.webp&w=1920&q=75), [Web clipper](https://evernote.com/_next/image?url=%2Fimages%2Fsplit%2Fweb-clipper.webp&w=1920&q=75), [Handwriting to text](https://evernote.com/_next/image?url=%2Fimages%2Fsplit%2Fscan.webp&w=1920&q=75).
 
 ## Evidence
 

@@ -62,7 +62,7 @@ Plain, dependable Kanban.
 
 8 images are in [Total Screenshots](../../Total%20Screenshots/#kanboard).
 
-Images without a stated license are linked, not copied: [Board](https://github.com/kanboard/website/blob/09996c730a182462f949d96b5109e30882d5db6c/assets/img/board.png).
+These images are linked, not copied, because no license that allows copying was found: [Board](https://github.com/kanboard/website/blob/09996c730a182462f949d96b5109e30882d5db6c/assets/img/board.png).
 
 ## Evidence
 

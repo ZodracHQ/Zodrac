@@ -49,7 +49,7 @@ A minimal list inside Gmail and Calendar.
 
 ## Interface
 
-**No image could be stored.** These are vendor images, and the vendor sites were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+**No image was found on an official page that could be read.** See the [list of missing images](../../Total%20Screenshots/#still-missing).
 
 ## Evidence
 

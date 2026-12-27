@@ -51,7 +51,7 @@ Team conversation in topics instead of live chat. **Closes on 1 March 2027**.
 
 ## Interface
 
-**No image could be stored.** These are vendor images, and the vendor sites were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [Todoist updates in a Twist thread](https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1800/https%3A%2F%2Fimages.ctfassets.net%2Fdm4oa8qtogq0%2F4xjQiS4YYX4ao6lcbQKI0k%2Fc3cce9c56a60fdc5b0f2f31f39e0dc27%2Ftw_integration-graphic-todoist-updates-for-twist.jpg), [Add a task from Twist](https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1800/https%3A%2F%2Fimages.ctfassets.net%2Fdm4oa8qtogq0%2F3o9rY0qSt7nLUVzEsyjRol%2F4b06c3f02ac4ee79c643b7c08dbf9331%2F3V8fFQMg.jpeg), [Comments and completions in a thread](https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1800/https%3A%2F%2Fget.todoist.help%2Fhc%2Farticle_attachments%2F360001969639), [Add to Todoist button on a message](https://res.cloudinary.com/imagist/image/fetch/q_auto,f_auto,c_scale,w_1800/https%3A%2F%2Fget.todoist.help%2Fhc%2Farticle_attachments%2F360001970499), [Todoist Comms, the replacement for Twist](https://twist.com/assets/home/comms/todoist_comms_w_1600.jpg).
 
 ## Evidence
 

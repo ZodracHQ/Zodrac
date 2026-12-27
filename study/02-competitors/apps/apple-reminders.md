@@ -52,7 +52,7 @@ The default list on every iPhone.
 
 ## Interface
 
-**No image could be stored.** These are vendor images, and the vendor sites were blocked in the research environment. See the [list of missing images](../../Total%20Screenshots/#still-missing).
+These images are linked, not copied, because no license that allows copying was found: [New reminder](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-app-new-reminder.png), [Reminder from Calendar](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-calendar-add-reminder.png), [Location and messaging options](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-app-new-reminder-when-messaging-on.png), [List menu](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-app-more-show-completed.png), [New list](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-new-standard-list.png), [Tags](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-tags.png), [List with sections menu](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-more-select-reminders.png), [Select several reminders](https://cdsassets.apple.com/live/7WUAS350/images/ios/ios-26-iphone-16-pro-reminders-more-select-reminders-more-add-tag.png).
 
 ## Evidence
 
