@@ -6,8 +6,8 @@
 
 **Less distraction. More clarity. Better execution.**
 
-> **Status: research and product discovery.** There is no Zodrac application yet.
-> Nothing can be installed, and every capability below is planned, not implemented.
+> **Status: version 0.1, in review.** The personal side can be installed and tried.
+> It is new and has not been reviewed by an outside developer. See the [build plan](./plan/README.md).
 
 Zodrac is planned as an open-source, self-hosted personal AI assistant for people
 with ADHD, demanding workloads, complex responsibilities, and multiple ongoing projects.
@@ -43,8 +43,10 @@ families, professionals, teams, and organizations.
 
 | Implemented | Planned |
 | --- | --- |
-| None | Intelligent task management |
-| | Personal feed, where any post can lead to tasks, notes and events |
+| Personal feed, where a post can lead to tasks | Phone app, and saving while offline |
+| Undated tasks that always return | Notes and events from posts |
+| Web app in English and Arabic | Zodrac Circle, a feed for companies and groups |
+| Installation with one command, and a daily backup | Encrypted backups |
 | | Personal knowledge management |
 | | Independent notes and documents |
 | | Smart scheduling and calendar synchronization |
@@ -58,7 +60,6 @@ families, professionals, teams, and organizations.
 | | AI assistant integration, MCP server and client |
 | | Workflow automation |
 | | Cross-device synchronization |
-| | Self-hosting and automated backups |
 
 Planned capabilities may change or be dropped as the research and user testing progress.
 
@@ -72,6 +73,25 @@ Planned capabilities may change or be dropped as the research and user testing p
 - Respect individual working styles.
 - Protect user privacy and data ownership.
 - Keep the core experience simple.
+
+## Install
+
+Needs a Linux computer with Docker.
+
+```sh
+git clone https://github.com/ZodracHQ/Zodrac.git && cd Zodrac
+cp .env.example .env      # then fill in the three values
+docker compose up -d --build
+```
+
+Then open http://localhost:3000. The [server guide](./plan/server.md) covers a public address, updates and backups.
+
+## Build
+
+- [Build plan](./plan/README.md), with the order of work and the open questions
+- [Work items](./plan/work-items.md)
+- [Backend and web app guide](./plan/backend.md), with how to run it for development
+- [Server guide](./plan/server.md)
 
 ## Research
 

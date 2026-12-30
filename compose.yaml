@@ -1,0 +1,60 @@
+services:
+  zodrac:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://zodrac:${POSTGRES_PASSWORD:?Set it in .env}@db:5432/zodrac
+      ZODRAC_URL: ${ZODRAC_URL:?Set it in .env}
+      ZODRAC_SECRET: ${ZODRAC_SECRET:?Set it in .env}
+      ZODRAC_OPEN_SIGN_UP: ${ZODRAC_OPEN_SIGN_UP:-false}
+      ZODRAC_TRUSTED_PROXIES: ${ZODRAC_TRUSTED_PROXIES:-}
+      HOST: 0.0.0.0
+    # Reachable from this machine only. Put a proxy with HTTPS in front of it.
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  # A copy every day, kept for two weeks. It is not encrypted. See plan/server.md.
+  backup:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      PGHOST: db
+      PGUSER: zodrac
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set it in .env}
+      PGDATABASE: zodrac
+    volumes: ["./backups:/backups"]
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        umask 077
+        trap 'exit 0' TERM
+        while true; do
+          file=/backups/zodrac-$$(date +%F-%H%M%S).dump
+          # Old copies are removed only after a new one has succeeded.
+          if pg_dump -Fc -f "$$file.part" && mv "$$file.part" "$$file"; then
+            echo "Saved $$file"
+            find /backups -name 'zodrac-*.dump*' -mtime +14 -delete
+            sleep 86400 & wait $$!
+          else
+            echo "The backup failed. Trying again in five minutes." >&2
+            sleep 300 & wait $$!
+          fi
+        done
+    depends_on:
+      db: { condition: service_healthy }
+
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zodrac
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set it in .env}
+    volumes: ["db:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "zodrac"]
+      interval: 5s
+      retries: 20
+
+volumes:
+  db:

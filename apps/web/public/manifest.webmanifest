@@ -1,0 +1,9 @@
+{
+  "name": "Zodrac",
+  "short_name": "Zodrac",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f7f7",
+  "theme_color": "#f1f7f7",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

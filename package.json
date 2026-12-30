@@ -1,0 +1,26 @@
+{
+  "name": "zodrac",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @zodrac/server dev",
+    "start": "pnpm --filter @zodrac/server start",
+    "build": "pnpm --filter @zodrac/web build",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p apps/web",
+    "test": "vitest run",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

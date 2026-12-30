@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+.git
+.env
+study
+plan
+backups
+**/dist
+e2e
+test-results
