@@ -1,0 +1,30 @@
+services:
+  zodrac:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://zodrac:${POSTGRES_PASSWORD:?Set it in .env}@db:5432/zodrac
+      ZODRAC_URL: ${ZODRAC_URL:?Set it in .env}
+      ZODRAC_SECRET: ${ZODRAC_SECRET:?Set it in .env}
+      ZODRAC_OPEN_SIGN_UP: ${ZODRAC_OPEN_SIGN_UP:-false}
+      ZODRAC_TRUSTED_PROXIES: ${ZODRAC_TRUSTED_PROXIES:-}
+      HOST: 0.0.0.0
+    # Reachable from this machine only. Put a proxy with HTTPS in front of it.
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zodrac
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set it in .env}
+    volumes: ["db:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "zodrac"]
+      interval: 5s
+      retries: 20
+
+volumes:
+  db:

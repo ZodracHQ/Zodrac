@@ -1,6 +1,6 @@
 # Zodrac Study
 
-Product research for Zodrac. **Nothing described here has been built.**
+Product research for Zodrac. These pages describe plans. What has been built so far is listed in the [build plan](../plan/README.md).
 
 ## Start here
 

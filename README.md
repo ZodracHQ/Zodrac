@@ -6,8 +6,8 @@
 
 **Less distraction. More clarity. Better execution.**
 
-> **Status: research and product discovery.** There is no Zodrac application yet.
-> Nothing can be installed, and every capability below is planned, not implemented.
+> **Status: first backend code.** The research is written, and the backend has begun.
+> There is no application to use yet. See the [build plan](./plan/README.md).
 
 Zodrac is planned as an open-source, self-hosted personal AI assistant for people
 with ADHD, demanding workloads, complex responsibilities, and multiple ongoing projects.
@@ -43,8 +43,8 @@ families, professionals, teams, and organizations.
 
 | Implemented | Planned |
 | --- | --- |
-| None | Intelligent task management |
-| | Personal feed, where any post can lead to tasks, notes and events |
+| Personal feed, where a post can lead to tasks (backend only, in review) | Web and phone apps |
+| Undated tasks that always return (backend only, in review) | Notes and events from posts |
 | | Personal knowledge management |
 | | Independent notes and documents |
 | | Smart scheduling and calendar synchronization |
@@ -72,6 +72,13 @@ Planned capabilities may change or be dropped as the research and user testing p
 - Respect individual working styles.
 - Protect user privacy and data ownership.
 - Keep the core experience simple.
+
+## Build
+
+- [Build plan](./plan/README.md), with the order of work and the open questions
+- [Work items](./plan/work-items.md)
+- [Backend guide](./plan/backend.md), with how to run it
+- [Server guide](./plan/server.md)
 
 ## Research
 

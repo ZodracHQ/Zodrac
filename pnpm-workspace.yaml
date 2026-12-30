@@ -1,0 +1,7 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Let new releases age for two weeks before using them (value in minutes).
+# See rule 3 in study/11-architecture/technology-stack.md.
+minimumReleaseAge: 20160
