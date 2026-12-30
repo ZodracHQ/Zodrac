@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2024",
-    "lib": ["ES2024"],
+    "lib": ["ES2024", "DOM"],
     "module": "NodeNext",
     "types": ["node"],
     "strict": true,
@@ -14,5 +14,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["packages/*/src", "packages/*/test", "apps/server/src", "apps/server/test", "vitest.config.ts"]
+  "include": ["packages/*/src", "packages/*/test", "apps/server/src", "apps/server/test", "vitest.config.ts", "playwright.config.ts", "e2e"]
 }

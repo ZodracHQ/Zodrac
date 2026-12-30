@@ -4,3 +4,7 @@ node_modules
 .env
 study
 plan
+backups
+**/dist
+e2e
+test-results

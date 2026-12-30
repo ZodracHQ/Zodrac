@@ -1,6 +1,13 @@
-# Backend
+# Backend and Web App
 
-One server program and one PostgreSQL database. The code is in [`apps/server`](../apps/server), and rules shared with future apps are in [`packages/core`](../packages/core).
+One server program and one PostgreSQL database. The server also hands out the web app, so there is one address for everything.
+
+| Folder | Holds |
+| --- | --- |
+| [`packages/core`](../packages/core) | Rules shared by the server and every app |
+| [`apps/server`](../apps/server) | API, access rules, database |
+| [`apps/web`](../apps/web) | The pages, in React |
+| [`e2e`](../e2e) | The main path, tested in a real browser |
 
 ## Rules the code must keep
 
@@ -38,7 +45,7 @@ The full definition, with comments, is in [`0002_core.sql`](../apps/server/migra
 - The page says how many tasks are still waiting for their turn.
 - Missing a "do on" day is called "planned earlier", never "late".
 
-The return page covers the personal space only. How undated tasks return in a team is part of step 7.
+The return page covers the personal space only. How undated tasks return in a team is part of step 5.
 
 ## API
 
@@ -49,8 +56,10 @@ Everything under `/v1` needs a signed-in person. A signed-in person can read the
 | `POST /auth/sign-up/email`, `/auth/sign-in/email`, `/auth/sign-out` | Account and session |
 | `GET /v1/me`, `PATCH /v1/me/settings` | Person, spaces, time zone, tasks returned per day |
 | `GET /v1/today` | Promises, returning tasks, and one thing now |
-| `GET`, `POST /v1/spaces/:space/posts` | Feed, search (`q`), tag, hidden posts; new post or reply |
+| `GET`, `POST /v1/spaces/:space/posts` | Feed, search (`q`), `tag`, `day`, hidden posts; new post or reply |
 | `GET /v1/spaces/:space/tags` | Tags with counts |
+| `GET /v1/spaces/:space/days` | Posts per day in a month |
+| `GET /about` | Whether an account can be made |
 | `GET`, `PATCH /v1/posts/:id` | Post with replies, versions and tasks; edit or hide |
 | `POST /v1/posts/:id/erase` | Remove the words for good |
 | `GET`, `POST /v1/spaces/:space/tasks` | Tasks with a count for every state; new task, from a post or not |
@@ -61,29 +70,39 @@ Everything under `/v1` needs a signed-in person. A signed-in person can read the
 
 ## Run it
 
-Needs Node.js 22.18 or later, pnpm and PostgreSQL. There is no build step.
+To install it for use, follow the [server guide](./server.md). For development it needs Node.js 22.18 or later, pnpm and Docker.
 
 ```sh
 pnpm install
 docker run -d --name zodrac-db -p 127.0.0.1:5432:5432 \
   -e POSTGRES_USER=zodrac -e POSTGRES_PASSWORD=dev postgres:18
 
-pnpm typecheck
-pnpm test
+export DATABASE_URL=postgres://zodrac:dev@127.0.0.1:5432/zodrac
+export ZODRAC_SECRET=only-for-development-0123456789abcdef
 
-DATABASE_URL=postgres://zodrac:dev@127.0.0.1:5432/zodrac \
-ZODRAC_URL=http://localhost:3000 \
-ZODRAC_SECRET=$(openssl rand -base64 32) pnpm dev
+# The server, then the web app in a second terminal, at http://localhost:5173
+ZODRAC_URL=http://localhost:5173 pnpm dev
+pnpm --filter @zodrac/web dev
 ```
 
-Each test file makes its own empty database and removes it.
+To check a change:
 
-## Known limits of step 1
+```sh
+pnpm typecheck
+pnpm test                       # makes its own databases, and removes them
+pnpm build && pnpm test:browser # needs an empty database in DATABASE_URL
+```
+
+The browser test needs Chromium once: `pnpm exec playwright install chromium`.
+
+## Known limits of 0.1
+
+- Saving needs a connection. Unsaved words stay in the capture box on that device.
 
 - One layer checks access. PostgreSQL row rules come in step 2 as a second one.
 - No email is sent, so a forgotten password cannot be reset yet, and email addresses are not confirmed.
 - Arabic search finds whole words as written. It does not yet match a word with and without "ال", or different forms of the same letter.
-- Erased words stay in database backups made earlier, until those backups are deleted.
+- Erased words stay in daily copies made earlier, which are removed after 14 days.
 - Shared spaces work in the data and access rules, but there is no way yet to create one or invite people.
 
 ## Measured

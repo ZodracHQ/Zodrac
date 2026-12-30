@@ -24,7 +24,7 @@ These are **preliminary directions, not final architecture approval**.
 
 ## Update of 30 December 2026
 
-The founder asked for a build plan and for the backend to begin. The [build plan](../plan/README.md) follows the recommendations below and lists what is still unanswered. Questions 1 to 3 remain open. The proof stage has not started, and must still pass before the web app saves anything offline.
+The founder asked for a build plan and for the backend to begin. The [build plan](../plan/README.md) follows the recommendations below and lists what is still unanswered. The founder then confirmed PostgreSQL, asked for one milestone that holds the backend and the web app, and said to carry on with the proposed TypeScript and with the personal side first. Question 2, the technical reviewer, remains open. The proof stage has not started, and must still pass before the web app saves anything offline.
 
 The founder also chose the name Zodrac Circle for the company feed, turquoise for the personal side, and orange for Circle.
 

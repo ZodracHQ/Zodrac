@@ -1,17 +1,18 @@
+import staticFiles from "@fastify/static";
 import swagger from "@fastify/swagger";
 import type { TypeBoxTypeProvider } from "@fastify/type-provider-typebox";
-import { isTimeZone } from "@zodrac/core";
 import Fastify from "fastify";
 import type { Pool } from "pg";
 import { loadPerson, type Person } from "./access.ts";
-import { CALLER_ADDRESS, createAuth } from "./auth.ts";
+import { CALLER_ADDRESS, createAuth, readSignUp } from "./auth.ts";
 import type { Config } from "./config.ts";
 import { createDb } from "./db.ts";
 import { exportPersonalSpace } from "./export.ts";
-import { createPost, editPost, erasePost, readFeed, readPostWithContext, readTags } from "./posts.ts";
+import { createPost, editPost, erasePost, readDays, readFeed, readPostWithContext, readTags } from "./posts.ts";
 import { Problem } from "./problem.ts";
 import {
   ChangeParams,
+  DaysQuery,
   FeedQuery,
   IdParams,
   NewPost,
@@ -23,6 +24,7 @@ import {
   TaskEdit,
   TaskQuery,
 } from "./schemas.ts";
+import { editSettings, readMe } from "./settings.ts";
 import { answerTask, createTask, editTask, readTasks, readTaskWithContext, undoChange } from "./tasks.ts";
 import { readToday } from "./today.ts";
 
@@ -56,9 +58,32 @@ export async function createApp(config: Config, pool: Pool) {
     request.log.error(error);
     return reply.code(500).send({ error: { code: "server_error", message: "Something went wrong on the server." } });
   });
-  app.setNotFoundHandler((_request, reply) =>
-    reply.code(404).send({ error: { code: "not_found", message: "Not found." } }),
-  );
+
+  if (config.webFolder) {
+    // Files under /assets carry a hash of their content in their name.
+    await app.register(staticFiles, {
+      root: config.webFolder,
+      wildcard: false,
+      cacheControl: false,
+      setHeaders(reply, path) {
+        reply.header("cache-control", path.includes("/assets/") ? "public, max-age=31536000, immutable" : "no-cache");
+      },
+    });
+  }
+  app.setNotFoundHandler((request, reply) => {
+    // The web app has its own addresses, such as /today. They all start at index.html.
+    const isPage = request.method === "GET" && !/^\/(v1|auth|assets)\//.test(request.url);
+    if (config.webFolder && isPage && request.headers.accept?.includes("text/html")) return reply.sendFile("index.html");
+    return reply.code(404).send({ error: { code: "not_found", message: "Not found." } });
+  });
+  app.addHook("onSend", async (_request, reply) => {
+    reply.header(
+      "content-security-policy",
+      "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+    );
+    reply.header("x-content-type-options", "nosniff");
+    reply.header("referrer-policy", "same-origin");
+  });
 
   // Another website must not be able to act with a signed-in person's cookie.
   app.addHook("onRequest", async (request) => {
@@ -72,6 +97,8 @@ export async function createApp(config: Config, pool: Pool) {
     await pool.query("select 1");
     return { ok: true };
   });
+
+  app.get("/about", () => readSignUp(pool, config));
 
   app.route({
     method: ["GET", "POST"],
@@ -114,31 +141,10 @@ export async function createApp(config: Config, pool: Pool) {
 
       api.get("/openapi.json", { schema: { hide: true } }, async () => app.swagger());
 
-      const readMe = async (person: Person) => ({
-        id: person.id,
-        name: person.name,
-        personal_space: person.personalSpace,
-        settings: await db
-          .selectFrom("person_setting")
-          .select(["time_zone", "return_slot"])
-          .where("user_id", "=", person.id)
-          .executeTakeFirstOrThrow(),
-        spaces: await db
-          .selectFrom("space as s")
-          .innerJoin("membership as m", "m.space_id", "s.id")
-          .select(["s.id", "s.kind", "s.name", "m.role"])
-          .where("m.user_id", "=", person.id)
-          .orderBy("s.created_at")
-          .execute(),
-      });
-      api.get("/me", ({ person }) => readMe(person));
-      api.patch("/me/settings", { schema: { body: SettingsEdit } }, async ({ person, body }) => {
-        if (body.time_zone !== undefined && !isTimeZone(body.time_zone)) {
-          throw new Problem(400, "bad_time_zone", "This time zone is not known.");
-        }
-        await db.updateTable("person_setting").set(body).where("user_id", "=", person.id).execute();
-        return readMe(person);
-      });
+      api.get("/me", ({ person }) => readMe(db, person));
+      api.patch("/me/settings", { schema: { body: SettingsEdit } }, ({ person, body }) =>
+        editSettings(db, person, body),
+      );
 
       api.get("/today", ({ person }) => readToday(db, person));
       api.get("/export", async ({ person }, reply) => {
@@ -161,6 +167,11 @@ export async function createApp(config: Config, pool: Pool) {
       );
       api.get("/spaces/:spaceId/tags", { schema: { params: SpaceParams } }, ({ person, params }) =>
         readTags(db, person, params.spaceId),
+      );
+      api.get(
+        "/spaces/:spaceId/days",
+        { schema: { params: SpaceParams, querystring: DaysQuery } },
+        ({ person, params, query }) => readDays(db, person, params.spaceId, query.month),
       );
       api.get("/posts/:id", { schema: { params: IdParams } }, ({ person, params }) =>
         readPostWithContext(db, person, params.id),

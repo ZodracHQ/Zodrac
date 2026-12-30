@@ -108,6 +108,30 @@ it("finds words and tags in Arabic, hides posts, and shows replies in their thre
   expect(await find("hidden=true")).toEqual([p.id]);
 });
 
+it("places posts on the person's own calendar", async () => {
+  const sara = await server.signUp("Sara");
+  const id = newId();
+  await sara.call("POST", `/spaces/${sara.space}/posts`, { id, text: "Late at night" });
+  await server.pool.query("update post set created_at = '2026-12-30T22:30:00Z' where id = $1", [id]);
+  const found = async (day: string) =>
+    (await sara.call("GET", `/spaces/${sara.space}/posts?day=${day}`)).body.posts.length;
+  const days = async () => (await sara.call("GET", `/spaces/${sara.space}/days?month=2026-12`)).body;
+  expect(await days()).toEqual([{ day: "2026-12-30", count: 1 }]);
+  expect((await sara.call("PATCH", "/me/settings", { time_zone: "Africa/Cairo" })).status).toBe(200);
+  expect(await days()).toEqual([{ day: "2026-12-31", count: 1 }]);
+  expect([await found("2026-12-30"), await found("2026-12-31")]).toEqual([0, 1]);
+  expect((await sara.call("PATCH", "/me/settings", { time_zone: "+02:00" })).status).toBe(400);
+});
+
+it("previews the last two replies in the feed", async () => {
+  const p = await post("Three answers");
+  for (const text of ["one", "two", "three"]) await post(text, { reply_to: p.id });
+  const feed = (await mona.call("GET", `/spaces/${mona.space}/posts`)).body.posts;
+  const found = feed.find((x: { id: string }) => x.id === p.id);
+  expect(found.reply_count).toBe(3);
+  expect(found.latest_replies.map((r: { text: string }) => r.text)).toEqual(["two", "three"]);
+});
+
 it("pages through the whole feed once and reaches an end", async () => {
   const omar = await server.signUp("Omar");
   const ids: string[] = [];

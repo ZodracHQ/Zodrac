@@ -30,6 +30,7 @@ const requests = (space: string, post: string, task: string) =>
     ["GET", `/v1/spaces/${space}/posts`],
     ["POST", `/v1/spaces/${space}/posts`, { id: newId(), text: "Hello" }],
     ["GET", `/v1/spaces/${space}/tags`],
+    ["GET", `/v1/spaces/${space}/days?month=2026-12`],
     ["GET", `/v1/posts/${post}`],
     ["PATCH", `/v1/posts/${post}`, { text: "Changed" }],
     ["POST", `/v1/posts/${post}/erase`],
@@ -59,8 +60,8 @@ it("covers every route", () => {
   const known = requests("s", "p", "t").length;
   const tree = server.app.printRoutes({ commonPrefix: false });
   const routes = [...tree.matchAll(/\(([^)]+)\)/g)].flatMap((m) => m[1]!.split(", ")).filter((m) => m !== "HEAD");
-  // Beside /v1 there are only /health (GET) and /auth/* (GET and POST).
-  expect(routes.length - 3).toBe(known);
+  // Beside /v1 there are only /health and /about (GET), and /auth/* (GET and POST).
+  expect(routes.length - 4).toBe(known);
 });
 
 it("answers nothing to someone who is not signed in", async () => {

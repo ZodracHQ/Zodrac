@@ -1,4 +1,4 @@
-import { addDays, dayIn, type Day, FIRST_REVIEW_DAYS, isStorable, restUntil, reviewDay, wordsAt } from "@zodrac/core";
+import { addDays, type Day, FIRST_REVIEW_DAYS, isStorable, restUntil, reviewDay, wordsAt } from "@zodrac/core";
 import type { Selectable } from "kysely";
 import type { Static } from "typebox";
 import type { Person } from "./access.ts";
@@ -6,6 +6,7 @@ import { inSpace, recordChange } from "./changes.ts";
 import type { Db, Tables, Tx } from "./db.ts";
 import { notFound, Problem } from "./problem.ts";
 import type { NewTask, TaskAnswer, TaskEdit, TaskQuery } from "./schemas.ts";
+import { today } from "./settings.ts";
 
 const PAGE = 200;
 
@@ -27,15 +28,6 @@ const EDITABLE = [
 type Editable = Pick<Task, (typeof EDITABLE)[number]>;
 
 const isClosed = (status: Task["status"]) => status === "done" || status === "let_go";
-
-export async function today(db: Db | Tx, person: Person): Promise<Day> {
-  const { time_zone } = await db
-    .selectFrom("person_setting")
-    .select("time_zone")
-    .where("user_id", "=", person.id)
-    .executeTakeFirstOrThrow();
-  return dayIn(time_zone, new Date());
-}
 
 export async function readTask(db: Db | Tx, person: Person, id: string): Promise<Task> {
   const task = await db

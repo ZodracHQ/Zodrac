@@ -2,7 +2,8 @@ import { chooseReturning, type Day, daysBetween, dayIn } from "@zodrac/core";
 import type { Person } from "./access.ts";
 import { inSpace } from "./changes.ts";
 import type { Db } from "./db.ts";
-import { type Task, today } from "./tasks.ts";
+import { today } from "./settings.ts";
+import type { Task } from "./tasks.ts";
 
 type Reason = "due_passed" | "due_today" | "planned_today" | "planned_earlier" | "check_in" | "came_back";
 

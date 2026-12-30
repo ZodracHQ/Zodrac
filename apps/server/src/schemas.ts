@@ -23,10 +23,13 @@ export const FeedQuery = Type.Object(
     after: Type.Optional(Type.String({ maxLength: 200, description: "The `next` value of the previous page" })),
     q: Type.Optional(Type.String({ minLength: 1, maxLength: 200, description: "Words to find" })),
     tag: Type.Optional(Type.String({ minLength: 1, maxLength: 200 })),
+    day: Type.Optional(Day),
     hidden: Type.Optional(Type.Literal("true", { description: "Show hidden posts instead" })),
   },
   closed,
 );
+
+export const DaysQuery = Type.Object({ month: Type.String({ pattern: "^[12]\\d{3}-(0[1-9]|1[0-2])$" }) }, closed);
 
 export const NewPost = Type.Object({ id: Id, text: PostText, reply_to: Type.Optional(Id) }, closed);
 export const PostEdit = Type.Object(

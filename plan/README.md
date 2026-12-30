@@ -2,12 +2,27 @@
 
 How Zodrac gets built, from the first backend code to a company feed. This plan turns the [study](../study/) into work that can be done in order.
 
-**Started 30 December 2026, when the founder asked for the plan and for the backend to begin.** Step 1 is written and waiting for review. Nothing is deployed.
+**Started 30 December 2026.** The founder asked for one milestone that holds the backend and the web app together, so that a single install starts the whole application on PostgreSQL.
+
+## The milestone: Zodrac 0.1
+
+**[Zodrac 0.1: install and use](https://github.com/ZodracHQ/Zodrac/milestone/1)** is written, tested and waiting for review. Nothing is deployed.
+
+| In 0.1 | After 0.1 |
+| --- | --- |
+| Accounts, on a server that closes sign-up after its owner | Zodrac Circle for companies and groups |
+| The turquoise Me pages: timeline, post, today, tasks, archive, settings | Files, map, saved views, reactions and a full-page calendar |
+| Tasks made from the words of a post, and undated tasks that come back | AI, MCP and automations |
+| English and Arabic, on a computer and a phone browser | Saving while offline |
+| One command that starts the web app, the backend and PostgreSQL | The iPhone and Android app |
+| A copy of the database every day | Encrypted backups, password reset by email |
+
+It is the smallest version that one person can install and use every day.
 
 | Page | What it holds |
 | --- | --- |
 | [Work items](./work-items.md) | Every step as a list to tick off, each with a test that decides whether it is finished |
-| [Backend](./backend.md) | How the backend works, its rules, its API, and how to run it |
+| [Backend and web app](./backend.md) | How they work, their rules, the API, and how to run them |
 | [Server](./server.md) | What the server needs, and how Zodrac would be installed on it |
 
 ## What we are building
@@ -23,51 +38,47 @@ Both sides run on the same backend. Me is a space with one person. A Circle is a
 
 ```mermaid
 flowchart LR
-    B1[1. Core backend] --> B2[2. Complete personal backend]
-    B2 --> W[4. Web app: Me]
-    S[3. Offline proof] --> W
-    W --> U[5. Daily use]
-    U --> M[6. MCP and AI]
-    M --> C[7. Zodrac Circle]
-    C --> A[8. Automations]
-    U --> P[9. iPhone app]
+    V[0.1: backend and web app] --> U[Daily use]
+    U --> B[Complete personal side]
+    B --> M[MCP and AI]
+    S[Offline proof] --> O[Offline saving]
+    M --> C[Zodrac Circle]
+    C --> A[Automations]
+    O --> P[iPhone app]
 ```
 
 | Step | Result | Finished when |
 | --- | --- | --- |
-| **1. Core backend** | Accounts, feed, tasks from posts, returning tasks, undo, export | Reviewed and merged |
-| **2. Complete personal backend** | Files, notes, focus and resume, reminders, backups | A restore into an empty server gives the same data |
+| **0.1** | Install once, and use the personal side | Reviewed and merged |
+| **1. Daily use** | The founder uses it every day for four weeks | Used on 20 of 28 days with no lost data |
+| **2. Complete personal side** | Files, notes, focus and resume, reminders | Every page in the design exists |
 | **3. Offline proof** | A small throwaway test of two devices editing offline | No lost change in 10,000 random runs |
-| **4. Web app: Me** | The turquoise pages, on phone and computer | Capture works offline, and every page in the design exists |
-| **5. Daily use** | The founder uses it every day for four weeks | Used on 20 of 28 days with no lost data |
-| **6. MCP and AI** | Claude and other assistants can read, capture and suggest | An assistant can never change more than its token allows |
-| **7. Zodrac Circle** | Company feed, threads, team tasks | No private item can be reached by another member |
-| **8. Automations** | "When this happens, do that", through MCP | Every automatic change shows its cause and can be undone |
-| **9. iPhone app** | Share sheet, dependable alarms, Apple Reminders | Alarms arrive on a real phone in a two-week test |
+| **4. MCP and AI** | Claude and other assistants can read, capture and suggest | An assistant can never change more than its token allows |
+| **5. Zodrac Circle** | Company feed, threads, team tasks | No private item can be reached by another member |
+| **6. Automations** | "When this happens, do that", through MCP | Every automatic change shows its cause and can be undone |
+| **7. iPhone app** | Share sheet, dependable alarms, Apple Reminders | Alarms arrive on a real phone in a two-week test |
 
 Steps end when their test passes, not on a date. The study's effort estimates are in the [roadmap](../study/13-roadmap/).
 
-## Choices made so that work could begin
+## Choices
 
-The founder has not decided these. Each follows the study's recommendation and can still be changed.
-
-| Choice | Used for now | Cost of changing it later |
-| --- | --- | --- |
-| Language and database | TypeScript and PostgreSQL | Low until step 2. High after the web app exists |
-| First version | Me first, Circle afterwards | Low. Step 7 can move before step 6 |
-| Sign-in | The better-auth library | Low. Only one file knows about it |
-| New undated task | First returns after three days | None. One number |
+| Choice | State |
+| --- | --- |
+| PostgreSQL | Confirmed by the founder on 30 December 2026 |
+| One milestone for the backend and the web app | Asked for by the founder on 30 December 2026 |
+| TypeScript, and Me before Circle | Put to the founder on 30 December 2026, who said to carry on |
+| better-auth for sign-in | Follows the study. Only one file knows about it |
+| Plain CSS and native controls in the web app | Differs from the study, which suggested Tailwind and React Aria. It means fewer parts to keep up to date |
+| A new undated task first returns after three days | A starting guess. One number |
 
 ### One difference from the study
 
-The study puts the offline proof before any lasting code. The founder asked to start the backend now, so step 1 is lasting code. It holds only the parts that the proof cannot overturn: the data, the rules and the access checks. It already has what either sync method needs: IDs made on the device, and changes numbered in one order. **The proof must still pass before the web app saves anything offline.**
+The study puts an offline proof before any lasting code. The founder asked to build now, so 0.1 is lasting code. It already has what either sync method needs: IDs made on the device, and changes numbered in one order. **0.1 needs a connection to save.** Unsaved words in the capture box stay on the device, but real offline saving waits for the proof.
 
 ## Open questions for the founder
 
-1. **Is TypeScript with PostgreSQL approved?** Recommended: yes.
-2. **Does Circle come first, or after personal use?** Recommended: after, so that the idea is proven before it grows.
-3. **Should the Circle feed look like Memos, or closer to Facebook?** This is needed only before step 7.
-4. **Who is the experienced developer who reviews access rules, sync and migrations?** Tests cover these, but they do not replace a person. This is needed before anyone else's data is stored.
+1. **Who is the experienced developer who reviews access rules and migrations?** Tests cover these, but they do not replace a person. This is needed before anyone else's data is stored.
+2. **Should the Circle feed look like Memos, or closer to Facebook?** This is needed only before step 5.
 
 ## Limits that still hold
 

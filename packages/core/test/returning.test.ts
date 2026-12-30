@@ -18,6 +18,7 @@ describe("days", () => {
   it("knows real time zones", () => {
     expect(isTimeZone("Africa/Cairo")).toBe(true);
     expect(isTimeZone("Africa/Nowhere")).toBe(false);
+    expect(isTimeZone("+02:00")).toBe(false);
   });
 });
 

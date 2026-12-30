@@ -5,6 +5,7 @@ import type { Person } from "./access.ts";
 import { inSpace, recordChange } from "./changes.ts";
 import type { Db, Tx } from "./db.ts";
 import { notFound, Problem } from "./problem.ts";
+import { timeZone } from "./settings.ts";
 import type { FeedQuery, NewPost, PostEdit } from "./schemas.ts";
 
 const PAGE = 50;
@@ -27,7 +28,7 @@ function basePosts(db: Db | Tx) {
       sql<Date | null>`case when p.revision > 1 then r.created_at end`.as("edited_at"),
       "p.hidden_at",
       "p.erased_at",
-      sql<number>`(select count(*) from post c where c.reply_to = p.id and c.erased_at is null)`.as("reply_count"),
+      sql<number>`(select count(*) from post c where c.reply_to = p.id and c.erased_at is null and c.hidden_at is null)`.as("reply_count"),
     ]);
 }
 
@@ -71,7 +72,11 @@ export async function readPost(db: Db | Tx, person: Person, id: string) {
 
 export async function readPostWithContext(db: Db, person: Person, id: string) {
   const post = await readPost(db, person, id);
-  const replies = await basePosts(db).where("p.reply_to", "=", id).orderBy("p.created_at").orderBy("p.id").execute();
+  const replies = await basePosts(db)
+    .where("p.reply_to", "=", id)
+    .where("p.erased_at", "is", null)
+    .where("p.hidden_at", "is", null)
+    .orderBy("p.created_at").orderBy("p.id").execute();
   const revisions = await db
     .selectFrom("post_revision")
     .select(["number", "body as text", "created_at"])
@@ -97,6 +102,13 @@ export async function readFeed(db: Db, person: Person, spaceId: string, query: S
     if (!isStorable(tag)) throw new Problem(400, "bad_text", "The tag contains characters that cannot be used.");
     posts = posts.where(sql<boolean>`p.tags @> array[${tag}]::text[]`);
   }
+  if (query.day !== undefined) {
+    const zone = await timeZone(db, person);
+    posts = posts.where(
+      sql<boolean>`p.created_at >= ${query.day}::timestamp at time zone ${zone}
+        and p.created_at < (${query.day}::timestamp + interval '1 day') at time zone ${zone}`,
+    );
+  }
   // Replies appear under their post, except where they were looked for.
   if (query.q === undefined && query.tag === undefined && !query.hidden) posts = posts.where("p.reply_to", "is", null);
   if (query.after !== undefined) {
@@ -107,10 +119,48 @@ export async function readFeed(db: Db, person: Person, spaceId: string, query: S
   const page = rows.slice(0, PAGE);
   const last = page.at(-1);
   return {
-    posts: await withRecords(db, page),
+    posts: await withLatestReplies(db, await withRecords(db, page)),
     // Null means the person has reached the end.
     next: rows.length > PAGE && last ? writeCursor(last.created_at, last.id) : null,
   };
+}
+
+/** Adds the last two replies of each post, oldest first, for a preview. */
+async function withLatestReplies<T extends { id: string }>(db: Db, posts: T[]) {
+  const { rows } = await sql<{ reply_to: string; id: string; author_name: string; text: string }>`
+    select reply_to, id, author_name, text
+    from (
+      select p.reply_to, p.id, u.name as author_name, r.body as text, p.created_at,
+        row_number() over (partition by p.reply_to order by p.created_at desc, p.id desc) as place
+      from post p
+      join post_revision r on r.post_id = p.id and r.number = p.revision
+      join "user" u on u.id = p.author_id
+      where p.reply_to = any(${posts.map((p) => p.id)}::uuid[]) and p.erased_at is null and p.hidden_at is null
+    ) latest
+    where place <= 2
+    order by created_at, id
+  `.execute(db);
+  return posts.map((post) => ({
+    ...post,
+    latest_replies: rows.filter((r) => r.reply_to === post.id).map(({ reply_to: _, ...reply }) => reply),
+  }));
+}
+
+/** How many posts were written on each day of a month, on the person's own calendar. */
+export async function readDays(db: Db, person: Person, spaceId: string, month: string) {
+  person.mayRead(spaceId);
+  const zone = await timeZone(db, person);
+  const start = `${month}-01`;
+  const { rows } = await sql<{ day: string; count: number }>`
+    select (created_at at time zone ${zone})::date as day, count(*) as count
+    from post
+    where space_id = ${spaceId} and reply_to is null and hidden_at is null and erased_at is null
+      and created_at >= ${start}::timestamp at time zone ${zone}
+      and created_at < (${start}::timestamp + interval '1 month') at time zone ${zone}
+    group by 1
+    order by 1
+  `.execute(db);
+  return rows;
 }
 
 function writeCursor(at: Date, id: string): string {

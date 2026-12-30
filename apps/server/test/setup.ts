@@ -27,6 +27,7 @@ export async function startApp(options: { openSignUp?: boolean } = {}) {
       openSignUp: options.openSignUp ?? true,
       limitSignIn: false,
       trustedProxies: [],
+      webFolder: null,
       log: false,
     },
     pool,

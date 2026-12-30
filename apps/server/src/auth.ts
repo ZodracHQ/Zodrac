@@ -28,12 +28,8 @@ export function createAuth(pool: Pool, config: Config) {
     databaseHooks: {
       user: {
         create: {
-          // A self-hosted server belongs to its owner. The first account may
-          // always be created; later ones only when the owner allows it.
           before: async () => {
-            if (config.openSignUp) return;
-            const { rowCount } = await pool.query('select 1 from "user" limit 1');
-            if (rowCount) {
+            if (!(await readSignUp(pool, config)).sign_up_open) {
               throw new APIError("FORBIDDEN", { message: "Sign-up is closed on this server." });
             }
           },
@@ -41,6 +37,16 @@ export function createAuth(pool: Pool, config: Config) {
       },
     },
   });
+}
+
+/**
+ * A self-hosted server belongs to its owner. The first account may always be
+ * created; later ones only when the owner allows it.
+ */
+export async function readSignUp(pool: Pool, config: Config): Promise<{ sign_up_open: boolean; empty: boolean }> {
+  const { rowCount } = await pool.query('select 1 from "user" limit 1');
+  const empty = rowCount === 0;
+  return { sign_up_open: empty || config.openSignUp, empty };
 }
 
 export type Auth = ReturnType<typeof createAuth>;

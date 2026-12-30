@@ -1,3 +1,8 @@
+import { existsSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
+const webFolder = fileURLToPath(new URL("../../web/dist/", import.meta.url));
+
 export interface Config {
   databaseUrl: string;
   /** The address people open in the browser, without a slash at the end. */
@@ -11,6 +16,8 @@ export interface Config {
   limitSignIn: boolean;
   /** Addresses of proxies whose X-Forwarded-For header may be believed. */
   trustedProxies: string[];
+  /** The built web app, or null to run the API alone. */
+  webFolder: string | null;
   log: boolean;
 }
 
@@ -35,6 +42,7 @@ export function readConfig(env: NodeJS.ProcessEnv): Config {
     openSignUp: env.ZODRAC_OPEN_SIGN_UP === "true",
     limitSignIn: true,
     trustedProxies: (env.ZODRAC_TRUSTED_PROXIES ?? "").split(",").map((s) => s.trim()).filter(Boolean),
+    webFolder: existsSync(webFolder) ? webFolder : null,
     log: true,
   };
 }
